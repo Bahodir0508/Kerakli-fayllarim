@@ -1,0 +1,132 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+:root {
+	/*global o'zgaruvchi*/
+	--main-color: royalblue;
+}
+
+.container {
+	max-width: 1280px;
+	padding-bottom: 800px;
+	margin: auto;
+}
+
+.main-title {
+	font-size: 4rem;
+	text-align: center;
+}
+
+.element {
+	width: 300px;
+	height: 300px;
+	float: left;
+	margin: 34px;
+}
+
+.circle {
+	/*local o'zgaruvchilar*/
+	--b-radius: 50%;
+	box-shadow: 0 0 10px 10px var(--main-color) inset;
+	border-radius: var(--b-radius);
+}
+
+.square {
+	background-color: var(--main-color);
+	border-radius: 8px;
+}
+
+.box {
+	--main-color: red;
+	width: 600px;
+	border-radius: 10px;
+	border-radius: 10px solid var(--main-color);
+}
+
+.text-box {
+	color: white;
+	margin: 30px;
+	text-shadow: 4px 4px 10px var(--main-color);
+}
+
+.btn {
+	font-size: 3rem;
+	padding: 8px;
+	border-radius: 24px;
+	color: var(--main-color);
+}
+
+.clear {
+	clear: both;
+}
+
+.line {
+	width: calc(var(--i)*10%);
+	background-color: rgb(250, 0, 0 calc(var(--i)/10));
+	margin: 40px auto;
+	font-size: 30px;
+	text-align: center;
+	padding: 20px;
+	border: 1px solid black;
+}
+
+.animation-width {
+	width: 50%;
+	height: 440px;
+	background-color: royalblue;
+	margin-left: auto;
+	animation-name: changing-width;
+	animation-duration: 1s;
+	/*animation-direction: reverse;*/
+	animation-direction: alternate;
+	animation-fill-mode: forwards;
+	animation-iteration-count: 3;
+	animation-iteration-count: infinite;
+	animation-delay: 2s;
+}
+
+@keyframes changing-width {
+	from {
+		width: 20%;
+		background-color: red;
+		border-radius: 0;
+	}
+
+	to {
+		width: 100%;
+		background-color: royalblue;
+		border-radius: 60px;
+	}
+}
+
+.animation-rotate {
+	width: 500px;
+	aspect-ratio: 1/.87;
+	margin: 180px auto;
+	background-image: 
+	url();-----------------------------------Bu yerga rasm qo'yish kerak!
+	background-size: 100%;
+
+	background-color: royalblue;
+	border-radius: 70px;
+
+/*	animation-name: rotate;
+	animation-duration: 2s;
+	animation-iteration-count: infinite;
+	animation-timing-function: linear;*/
+
+	animation: name duration delay timing-function iter-count direction fill-mode;
+	animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate {
+	from {
+		transform: rotate(0);
+	}
+	from {
+		transform: rotateZ(360deg);
+	}
+}

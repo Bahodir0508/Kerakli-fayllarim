@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>	
+</head>
+<body>
+<script>
+
+//case-1
+// 1-7 gacha bo'lgan son berilgan butun sonlar berilgan. kitilgan songa mos ravishda hafta kunlarini so'zda ifodalovchi programma tuzilsin. (1-dushanba, 2-seshanba, .....h.,)
+/*
+let day = 7;
+
+
+switch (day) {
+  case 1:
+    day = "Dushanba";
+    break;
+  case 2:
+    day = "Seshanba";
+    break;
+  case 3:
+     day = "Chorshanba";
+    break;
+  case 4:
+    day = "Payshanba";
+    break;
+  case 5:
+    day = "Juma";
+    break;
+  case 6:
+    day = "shanba";
+    break;
+  case 7:
+    day = "Yakshanba";
+}
+ console.log(day);
+*/
+
+//case-2
+//K butun soni berilgan. Baho natijalarini chiqaruvchi programma tuzing. (1-yomon, 2-qoniqarsiz, 3-qoniqarli, 4-yaxshi, 5-a'lo)
+
+/*
+let k = 6;
+
+switch(k) {
+	case 1:
+		k = "yomon";
+		break;
+	case 2:
+		k = "qoniqarsiz";
+		break;
+	case 3:
+		k = "qoniqarli";
+		break;
+	case 4:
+		k = "yaxshi";
+		break;
+	case 5:
+		k = "a'lo"
+		break;
+	default:
+		k = "bunday baho yo'q";
+}
+console.log(k);
+*/
+
+//case-3
+// oy raqamini berilgan. kiritilgam oy qaysi faslga tegishli ekanligini aniqlovchi programma tuzilsin.(Masalan: 2chi oy, "qish")
+
+/*
+let k = 12;
+
+switch(k) {
+	case 12:
+		k = "qish";
+		break;		
+	case 1:
+		k = "qish";
+		break;	
+	case 2:
+		k = "qish";
+		break;	
+	case 3:
+		k = "bahor";
+		break;	
+	case 4:
+		k = "bahor";
+		break;	
+	case 5:
+		k = "bahor";
+		break;	
+	case 6:
+		k = "yoz";
+		break;
+	case 7:
+		k = "yoz";
+		break;	
+	case 8:
+		k = "yoz";
+		break;	
+	case 9:
+		k = "kuz";
+		break;
+	case 10:
+		k = "kuz";
+		break;
+	case 11:
+		k = "kuz";
+		break;
+	default:
+		k = "Bunday oy yo'q 12gacha bo'lgan sonni kiriting!"
+}
+
+console.log(k);
+
+*/
+
+//case-4
+// oy raqami berilgan shu oyda nechta kun borligini aniqlovchi programma tuzilsin.
+/*
+let k = 3;
+
+switch(k) {
+	case 12:
+		k = "dekabr-31";
+		break;		
+	case 1:
+		k = "yanvar-31";
+		break;	
+	case 2:
+		k = "fevral-29";
+		break;	
+	case 3:
+		k = "mart-31";
+		break;	
+	case 4:
+		k = "aprel-30";
+		break;	
+	case 5:
+		k = "may-31";
+		break;	
+	case 6:
+		k = "iyun-30";
+		break;
+	case 7:
+		k = "iyul-31";
+		break;	
+	case 8:
+		k = "avgust-31";
+		break;	
+	case 9:
+		k = "sentiyabr-30";
+		break;
+	case 10:
+		k = "oktyabr-31";
+		break;
+	case 11:
+		k = "noyabr-30";
+		break;
+	default:
+		k = "Bunday oy yo'q 12gacha bo'lgan sonni kiriting!"
+}
+
+console.log(k);
+*/
+
+//case-5
+//A, B haqiqiy va amal butun  soni berilgan. A va B sonlari ustida arifmetik amallar bajaruvchi programma tuzilsin. Amal quyidagi qiymatlarni qabul qiladi: 1-qo'shish, 2-ayirish, 3-bo'lish, 4-ko'paytirish.
+
+/*
+let a = 3000;
+let b = 3;
+
+let k = 5;
+
+switch(k) {
+	case 1:
+	k = ("a + b =",	a + b);
+	break;
+	case 2:
+	k = ("a - b =",	a - b);
+	break;
+	case 3:
+	k = ("a * b =",	a * b);
+	break;
+	case 4:
+	k = ("a / b =",	a / b);
+	break;
+	default:
+	k = ("4gacha son kiriting bunday amal yo'q");
+
+}
+
+console.log(k);
+
+*/
+//case-6
+// uzunlik birliklari quyidagi tartibda berilgan. 1-destimetr, 2-kilometr, 3-metr, millimetr, 5-santimetr, santimetr. uzunlik birlgini bildiruvchi son berilgan (1-5 oraliqda) va shu birlikdagi mesma uzunligi berilgan(haqiqiy son). kesmaning uzunligini metrlarda ifodalovchi programma tuzilsin
+/*
+let k = 5;
+
+switch(k) {
+	case 1:
+	k = ("10destimetr-1metr");
+	break;
+	case 2:
+	k = ("1kilometr-1000metr");
+	break;
+	case 3:
+	k = ("1metr-1metr");
+	break;
+	case 4:
+	k = ("1000millimetr-1metr");
+	break;
+	case 5:
+	k = ("100santimetr-1metr");
+	break;
+	default:
+	k = ("5gacha son kiriting bunday o'lchov birligi yo'q");
+}
+
+console.log(k);
+*/
+
+//case-7
+// og'irlik birliklari quyidagi tartibda berilgan. 1-kilometr, 2-millimetr, 3-gramm, 4-millimetr, 5-santimetr. uzunlik birligini bildiruvchi soni berilgan va shu birlikdagi og'irlik qiymati berilgan. og'irlikni kilogramda ifodalovchi programma tuzilsin.
+/*	
+let k = 5;
+
+switch(k) {
+	case 1:
+	k = ("1kilogram-1kilogram");
+	break;
+	case 2:
+	k = ("10000milligram-1kilogram");
+	break;
+	case 3:
+	k = ("1000gram-1kilogram");
+	break;
+	case 4:
+	k = ("1tonna-1000kilogram");
+	break;
+	case 5:
+	k = ("1sentner-10000kilogram");
+	break;
+	default:
+	k = ("5gacha son kiriting bunday og'irlik birligi yo'q");
+}
+
+console.log(k);
+*/
+
+//case-8
+// sanani bildiruvchi ikki butun son berilgan D(kun) va M(oy).Kabisa bo'lmagan yilida 366 kun, kabisa bo'lmagan yilda 365 kun bor bo'ladi.
+/*
+let d = 12;
+let m = 12;
+
+switch(m) {
+	case 12:
+		if(d<=31){m = "dekabr";}
+		break;		
+	case 1:
+		if(d<=31) {m = "yanvar";}
+		break;	
+	case 2:
+		if(d<=28) {m = "fevral";}
+		break;	
+	case 3:
+		if(d<=31) {m = "mart";}
+		break;	
+	case 4:
+		if(d<=30) {m = "aprel";}
+		break;	
+	case 5:
+		if(d<=31) {	m = "may";}
+		break;	
+	case 6:
+		if(d<=30) {k = "iyun";}
+		break;
+	case 7:
+		if(d<=31) {m = "iyul";}
+		break;	
+	case 8: 
+		if(d<=31) {m = "avgust";}
+		break;	
+	case 9:
+		if(d<=30) {m = "sentiyabr";}
+		break;
+	case 10:
+		if(d<=31) {m = "oktyabr";}
+		break;
+	case 11:
+		if(d<=30) {m = "noyabr";}
+		break;
+	default:
+		m = "Bunday oy yo'q 12gacha bo'lgan sonni kiriting!"
+}
+
+console.log(d+m);
+*/
+
+//case-9
+// ikkita son berilgan D (kun) va M (oy). (Kabisa bo'lmagan yil sanasi kiritiladi). berilgan sanadan keyingi sanani ifodalovchi programma tuzilsin.
+/*
+let d = 12;
+let m = 12;
+
+switch(m) {
+	case 12:
+		if(d<=31){m = "dekabr";}
+		break;		
+	case 1:
+		if(d<=31) {m = "yanvar";}
+		break;	
+	case 2:
+		if(d<=29) {m = "fevral";}
+		break;	
+	case 3:
+		if(d<=31) {m = "mart";}
+		break;	
+	case 4:
+		if(d<=30) {m = "aprel";}
+		break;	
+	case 5:
+		if(d<=31) {	m = "may";}
+		break;	
+	case 6:
+		if(d<=30) {k = "iyun";}
+		break;
+	case 7:
+		if(d<=31) {m = "iyul";}
+		break;	
+	case 8: 
+		if(d<=31) {m = "avgust";}
+		break;	
+	case 9:
+		if(d<=30) {m = "sentiyabr";}
+		break;
+	case 10:
+		if(d<=31) {m = "oktyabr";}
+		break;
+	case 11:
+		if(d<=30) {m = "noyabr";}
+		break;
+	default:
+		m = "Bunday oy yo'q 12gacha bo'lgan sonni kiriting!"
+}
+
+console.log(d+m);
+*/
+
+//case-10
+// robot faqat to'rtta tomonga ko'cha oladi("s"-shimol, "j"-janub "q"-sharq, "g'"-g'arb) va uchta raqamli komanda : o-harakatni  davom ettir, 1-chapga buril. Y-robot yo'nalishi va K-kamanda berilgan. Berilgan kamanda bajarilgandan keying robot holatini aniqlovchi programma tuzilsin.
+/*
+let k = 1;
+
+switch(k) {
+	case o:
+		k = "Harakatni davom ettir";
+		break;
+	case 1:
+		k = "chapga buril";
+		break;
+	case y:
+		k = "robot yo'nalishi";
+		break;
+	default:
+		k = "Bunday kamanda yo'q!";
+}
+*/
+
+
+
+
+//case-11
+// Lokatr dunyoning bir tomoniga qaratilgan ("s"-shimol, "q"-sharq, "g'"-g'arb) va uchta raqamli kamanda: 0-o'ngga buril, 2-burilish 180gradus. C-lakatirning boshlang'ich holati va K1, K2 - kamandalar berilgan. Berilgan kamanda bajarilgandan keyin lakatr holatini aniqlovchi programma tuzilsin.
+
+//case-12
+// doiraning elementlari quyidagi tartibda nomerlangan. 1-radius R, 2-diametr D=2*R, 3- uzunligi L=2*pi*R, 4-doiraning yuzasi S=pi*R**2. shu elementlardan bittasi berilgan qolgam=nlarini topuvchi programma tuzilsin. pi=3,14
+
+
+//case-13
+// teng yonli uchburchak elementlari quyidagi tartibda nomerlangan. 1-kateti a, 2-gipotenuza c=a*ildizda 2, 3-gepotenuzaga tushirilgan balandlik h=c/2, 4-yuzasin S= suratda=> c*h maxrajda 2. shu elementlardan bittasi berilganda qolganlarini topuvchi programma tuzilsin. 
+
+//case-14
+// teng tomonli uchburchakning elementlari quyidagi tartibda nomerlangan. 1-tomoni a, 2-ichki chizilgan aylaning radiusi R1=a*ildizda 3/6, 3-tashqi chizilgan aylaning radiusi R2=2*R1, 4-yuzasi S=a**2 ildizda 3/4. shu elementlardan bittasi berilgan qolganlarini topuvchi programma tuzilsin.
+
+//case-15
+// o'yin kartasi turlari berilgan 1-g'isht, 2-olma, 3-chillak, 4-qarg'a 10lik kartadan katta kartalar quyidagi qiymatlarni o'zlashtirilgan: 11-valet, 12-dama, 13-qirol, 14-tuz ikkita butun son berilgan N-karta qiymati (6<=N<=14), M-karta turi(1<=M<=4) kiritilganda karta nomlarini(masalan: "olti qarg'a") 
+
+//case-16
+// yoshni yillarda  aniqlovchi 20-69 gacha butun son berilgan. son kiritilganda unga mos so'zlarda ifodalovchi programma tuzilsin. ("yigirma yosh", "qirq uch yosh" va h.k)
+
+
+
+//case-17
+//o'quv masalalarini aniqlovchi 10-40 gacha butun son berilgan, son kiritilganda unga mos so'zlarda ifodalovchi programma tuzilsin. ("yigirma masala", "o'n uchta masala" va h.k)
+
+//case-18
+// 100-999 gacha oraliqdagi sonlarni so'zlasrda ifodalovchi  programma tuzilsin. (masalan: 123-"bir yuz yigirma uch").
+
+//case-19
+// sharq kalendarlarida 60 yillik davr qabul qilingan. Yil muchali 5 ta rang(yashil, qizil, sariq, oq va qora) va 12ta hayvon (sichqon, sigir, yo'lbars, quyon, ajdar, ilon, ot, qo'y, maymun, tovuq, it va to'ng'izlardan) nomlaring kombinatsiyasidan kelib chiqadi. Yilning raqamiga qarab uning muchalini aniqlovchi programma tuzilsin. 1984-davr boshi: "yashil qichqon yili".
+
+//case-20
+// ikkita burj vaqtlarini qniqlovchi butun son berilgan: D(kun), M(oy). Berilgan sana qaysi burjga kirishini aniqlovchi programma tuzilsin."Qarg'a (20.1-18.2)",n "Baliq (19.2-20.3)", "Qo'y (21.3-19.4)", "Buzoq (20.4-20.5)", "Egizaklar (21.5-21.6)", "Qisqisbaqa (22.6-22.7)", "Arslon (23.7-22.8)", "Parizod (23.8-22.9", "Tarozi (23.9-22.10)", "Chayon (23.10-22.11)", "O'qotar (23.11-21.12)", "Echki (22.12-19.1" 
+</script>
+</body>
+</html>

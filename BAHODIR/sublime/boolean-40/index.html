@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>	
+</head>
+<body>
+
+Math.round(x)	X ni eng yaqin butun songa yaxlitlangan holda qaytaradi
+Math.ceil(x)	X ni eng yaqin butun songa yaxlitlangan holda qaytaradi
+Math.floor(x)	X ni eng yaqin butun soniga yaxlitlangan holda qaytaradi
+Math.trunc(x)	x ning butun qismini qaytaradi ( ES6 da yangi )
+
+<script>
+
+//boolean-1
+// A butun son berilgan. Jumlani rostlikka tekshiring. "A soni musbat"
+
+/*
+let a = 10;
+if(a%2===0) {
+	if(a > 0) {console.log(a + "bu butun musbat son");}
+}
+else  {console.log(a + "bu musbat son emas");} 
+*/
+//boolean-2
+// A butun son berilgan. Jumlani rostlikka tekshiring. "A soni toq son"
+/*
+let a = 13;
+
+if(a%2===1) { console.log(a + "soni toq son");}
+	else { console.log(a + "soni toq son emas");}
+*/
+//boolean-3
+// A butun son berilgan. Jumlani rostlikka tekshiring. "A soni juft son"
+/*
+let a = 12;
+
+if(a%2===0) { console.log(a + "soni juft son");}
+	else { console.log(a + "soni juft son emas");}
+*/
+//boolean-4
+// ikkita butun A va B son berilgan. Jumlani rostlikka tekshiring. "A>2 va B>=3"
+/*
+let a = 2;
+let b = 3;
+
+if(a>2 && b<=3) { console.log("to'g'ri son kiritdingiz");}	
+else { console.log("siz nato'g'ri son kiritdingiz");}
+*/
+//boolean =-5
+// ikkita butun A va B sonlari berilgan. Jumlani rostlikka tekshiring. "A<= 0 yoki b -2"
+/*
+let a = 0;
+let b = -2;
+
+
+if(a>0 && b<-3) { console.log("siz to'g'ri qiymat kiritdingiz");}
+else { console.log("siz nato'g'ri son kiritdingiz");}
+*/
+//boolean-6
+// uchta a, B, C butun sonlari berilgan. Jumlani rostlikka tekshiring. "A<= B <= C"
+/*
+let a = 1;
+let b = 2;
+let c = 3;
+
+if(a<=b && b<=c) { console.log("siz to'g'ri qiymat kiritdingiz");}
+else { console.log("siz nato'g'ri qiymat kiritdingiz");}
+*/
+//boolean-7
+//Uchta A, B, C butun sonlar berilgan. Jumlani rostlikka tekshiring. "B soni A va C sonlarini orasida yotadi"
+/*
+let a = 1;
+let b = 2;
+let c = 3;
+
+if(a%1===0) {
+	if(a<b && b<c) {console.log("siz to'g'ri qiymat kiritingiz");}
+}
+
+else {console.log("siz nato'g'ri qiymat kiritingiz");}
+*/
+//boolean-8
+// ikkita butun A va B sonlari berilgan.Jumlani rostlikka trkshiring."A va B sonlari toq sonlar"
+/*
+let a = 3;
+let b = 5;
+
+if(a%2===1 && b%2===1) {console.log("bu ikkita son ham toq sonlar");}
+else{console.log("bu ikkita son toq son emas");}
+*/
+//boolean-9 
+// ikkita butun A va B sonlari berilgan. Jumlani rostlikka tekshiring,"A va B sonlarning hech bo'lmaganda bittasi toq son"
+/*
+let a = 4;
+let b = 4;
+
+if(a%2===1 && b%2===0 || a%2===0 && b%2===1) {
+	console.log("bu sonlarning bitta toq son bittasi esa juft son");
+}
+else if(a%2===1 && b%2===1 || a%2===1 && b%2===1) {
+	console.log("bu sonlarning ikkasi ham toq sonlar");
+
+}
+else {console.log("bu sonlarning ikkalasi ham juft sonlar nato'g'ri qiymat berilgan");}
+
+*/
+//boolean-10
+// ikkita butun A va B sonlari berilgan. Jumlani rostlikka tekshiring,"A va B sonlarning faqat bittasi toq son"
+/*
+let a = 4;
+let b = 4;
+
+if(a%2===1 && b%2===0 || a%2===0 && b%2===1) {
+	console.log("bu sonlarning bitta toq son bittasi esa juft son");
+}
+else{console.log("bu sonlarning ikkalasi ham juft sonlar qiymat nato'g'ri berilgan");}
+*/
+
+// boolean-11
+// ikkita butun A va B sonlari berilgan. Jumlani rostlikka tekshiring,"A va B sonlarning har ikkalasi ham toq son yoki juft son
+/*
+let a = 7;
+let b = 9; 
+if(a%2===0 && b%2===0) {console.log("bu ikkala sonlar juft son"); 
+}
+else if(a%2===1 && b%2===1) {
+	console.log("bu ikkala sonlar toq son")
+}
+else {console.log("bu sonni bittasi toq son bittasi juft son");}
+*/
+
+//boolean-12
+//uchta A, B, C butun sonlar berilgan. Jumlani rostlikka tekshiring. "A, B, C sonlarining har biri musbat"
+/*
+let a = 2;
+let b = 4;
+let c = 6;
+
+if(a>0 && b>0 && c>0) {
+	console.log("bu uchala sonalarni hammasi musbat sonlar")
+}
+else console.log("bu sonlarni hammasi ham musbat emas");
+*/
+
+//boolean-13
+//uchta A, B, C butun sonlar berilgan. Jumlani rostlikka tekshiring. "A, B, C sonlarining hech bo'lmaganda bittasi musbat"
+/*
+let a = 2;
+let b = -7;
+let c = 6;
+
+if(a>0 && b>0 && c<0
+	||
+	a>0 && b<0 && c>0
+	||
+	a<0 && b>0 && c>0
+	) {
+	console.log("bu sonlarning hech bo'lmaganda bittasi musbat son")
+}
+
+else if(a>0 && b>0 && c>0) {
+	console.log("bu sonlarning hammasi musbat son")
+}
+else console.log("sonlarning hammasi manfiy son")
+*/
+
+// boolean-14
+//uchta A, B, C butun sonlar berilgan. Jumlani rostlikka tekshiring. "A, B, C sonlarining faqat bittasi musbat bittasi musbat"
+/*
+let a = 2;
+let b = -7;
+let c = 6;
+
+if(a>0 && b>0 && c<0
+	||
+	a>0 && b<0 && c>0
+	||
+	a<0 && b>0 && c>0
+	) {
+	console.log("bu sonlarning hech bo'lmaganda bittasi musbat son")
+}
+
+else if(a>0 && b>0 && c>0) {
+	console.log("bu sonlarning hammasi musbat son")
+}
+else console.log("sonlarning hammasi manfiy son")
+*/
+
+//boolean-16
+// musbat butun son berilgan. Jumlani rostlikka tekshiring."berilgan son ikki xonali juft son"
+/*
+let a = 12;
+
+if(a>9 && a<=99) {
+	if(a%2===0) {
+		console.log("bu son ikki xonali juft son");
+	}
+	else console.log("bu son ikki xonali lekin juft son emas");
+}
+else console.log("bu ikki honali son emas");
+*/
+
+// boolean-17
+// musbat butun son berilgan. Jumlani rostlikka tekshiring."berilgan son ikki xonali juft son"
+/*
+let a = 12;
+
+if(a>99 && a<=999) {
+	if(a%2===1) {
+		console.log("bu son uch xonali toq son");
+	}
+	else console.log("bu son uch xonali lekin toq son emas");
+}
+else console.log("bu uch honali son emas");
+*/
+
+// boolean-18
+// Jumlani rostlikka tekshiring. "Berilgan uchta butun sonlarning hech bo'lmaganda 2tasi bir biriga teng"
+/*
+let a = 1;
+let b = 2;
+let c = 4;
+
+if(a===b || a===c || b===c) {
+	console.log(" bir biriga teng sonlar bor");
+}
+else {
+	console.log("ikkita bir biriga teng son yo'q");
+}
+*/
+
+// boolean-19
+// jumlani rotlikka tekshiring. "berilgan uchta butun sonlarning hech bo'lmaganda biri jufti o'zaro qarama-qarshi"
+/*
+let a = 6;
+let b = -6;
+let c = -6;
+
+if (a===-b || a===-c || b===-c || 
+	-a=== b || -a===c -b===c) {
+	console.log(" bir biriga qarama-qarshi sonlar bor");
+}
+else {
+	console.log(" bir biriga qarama-qarshi son yo'q");
+}
+*/
+
+// boolean-20
+// uch xonali son berilgan.jumlani rostlikka tekshiring. "ushbu sonning raqamlari har xil"
+/*
+let a = 246;
+
+let y = a / 100 % 10; 
+let o = a / 10 % 10;
+let b = a % 10;
+
+if(y!=o && y!=b && o!=b ) console.log("ushbu sonni hammasi har xil sonlar emas!");
+
+else console.log("Codingiz xato ushbu sonni hammasi har xil sonlar");
+*/
+
+// boolean-21
+// uch xonali son berilgan.jumlani rostlikka tekshiring. "ushbu sonning raqamlari ketma-ket o'sibchi bo'lib joylashgan"
+/*
+let a = 246;
+
+let y = a / 100 % 10; 
+let o = a / 10 % 10;
+let b = a % 10;
+
+if(y<o && y<b && o<b ) console.log("ushbu sonlarning hammasi o'sib boruvchi");
+else console.log("Codingiz xato ushbu ushbu sonlarning hammasi o'sib boruvchi emas!");
+*/
+
+//boolean-22
+// uch xonali son berilgan.jumlani rostlikka tekshiring. "ushbu sonning raqamlari ketma-ket o'sibchi bo'lib joylashgan yoki kamayib boruvchi ketma-ketlikga ega"
+/*
+let a = 246;
+
+let y = Math.floor(a / 100 % 10); 
+let o = Math.floor(a / 10 % 10);
+let b = Math.floor(a % 10;)
+
+if(y<o && y<b && o<b ) console.log("bu sonlarning hammasi o'sib boruvchi");
+else if(y>o && y>b && o>b) console.log("bu sonlarning hammasi kamayib boruvchi")
+else console.log("Codingiz xato bu sonlar o'sib boruvchi ham kamayib boruvchi ham emas!")
+*/
+
+//boolean-23
+//uch xonali son berilgan.jumlani rostlikka tekshiring. "ushbu sonni chapdan o'qiganda ham o'ngdan o'qiganda ham bir xil"
+/*
+let a = 343;
+console.log(a)
+let y = Math.floor(a / 100 % 10);
+let o = Math.floor(a / 10 % 10);
+let b = Math.floor(a % 10); 
+
+if(y===b) console.log(a, "bu son o'ngdan o'qiganda ham chapdan o'qiganda ham bir xil ");
+else console.log("Dastur xato!");
+*/
+//boolean-24
+// A, B, C sonlar berilgan (A soni noldan farqli). D=B**2-4AC diskerminantdan foydalanib, jumlani rostlikka tekshiring."Ax**2Bx+C=0 kvadrat tenglama haqiqiy ildizga ega".
+
+
+</script>
+</body>
+</html>

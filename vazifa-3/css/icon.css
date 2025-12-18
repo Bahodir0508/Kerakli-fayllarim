@@ -1,0 +1,75 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+
+.container {
+	max-width: 100vw;
+	height: 695px;
+	background-color: #D8830B;
+	display: flex;
+}
+
+
+.cars {
+	text-align: center;
+	margin-top: 40px ;
+	font-size: 3rem	;
+	color: #fff;
+}
+
+.container .car h1 {
+	width: 300px;
+	height: 80px;
+	color: #fff;
+	margin: 20px 0 ;
+	text-align: center;
+	
+} 
+
+
+.container .car > img {
+	width: 500px;
+	height: 460px;
+	margin-left: 400px;
+	cursor: pointer;
+}
+
+
+.container .car p > ion-icon:hover {
+	cursor: pointer;
+	color: black;
+}
+.container .car > img:hover {
+	filter: drop-shadow(2px 2px 20px #222);
+}
+
+.container > .icon {
+	width: 500px;
+	height: 600px;
+	margin: 90px 90px;
+	
+}
+
+.container .icon > ion-icon {
+	width: 40px;
+	height: 40px;
+	margin: 20px 0 ;
+	cursor: pointer;
+}
+
+.container .icon > ion-icon:hover {
+	color: red;
+}
+
+.container .icon > p{
+	width: 200px;
+	font-size: 30px;
+	margin-left: 50px;
+}
+
+.container .h1 {
+	margin: 40px 0;
+}

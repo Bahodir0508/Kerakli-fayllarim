@@ -1,0 +1,30 @@
+
+* {
+	margin:0;
+	padding: 0;
+	box-sizing: border-box;
+
+}
+
+.container {
+	width: 1280px;
+	height: 900px;
+	overflow: hidden;
+	left: 28	0px;
+	top: 40px;
+	border: 10px solid black;
+	position: absolute;
+}
+	
+.box {
+	width: 1180px;
+	height: 800px;
+	top: 40px;
+	left: 40px;
+	position: absolute;
+  	border: 5px solid black;
+  	
+  	background: conic-gradient(white 50%,black 50% );
+
+
+}

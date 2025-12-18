@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umra Sayohati</title>
+    <script src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+        header {
+            background: #333;
+            color: white;
+            padding: 20px;
+            font-size: 24px;
+        }
+        nav {
+            background: #444;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #ffcc00;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border: 1px solid red;
+        }
+        .step-item {
+            display: flex;
+            align-items: center;
+            margin: 10px 0;
+        }
+        .step-item input {
+            margin-right: 10px;
+        }
+        .progress-bar {
+            width: 100%;
+            background-color: #ddd;
+            border-radius: 5px;
+            overflow: hidden;
+            margin-top: 10px;
+        }
+        .progress {
+            height: 20px;
+            width: 0%;
+            text-align: center;
+            color: white;
+            line-height: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>Umra Sayohati</header>
+    <nav>
+        <a href="#home">Bosh sahifa</a>
+        <a href="#steps">Umra bosqichlari</a>
+        <a href="#duas">Duo va Zikrlar</a>
+        <a href="#tips">Foydali maslahatlar</a>
+        <a href="#services">Xizmatlarimiz</a>
+    </nav>
+    <div class="container" id="home">
+        <h2>Umra yo‘lboshchingizga xush kelibsiz</h2>
+        <p>Muqaddas sayohatingiz uchun zarur bo‘lgan barcha ma’lumotlar va yo‘l-yo‘riqlar.</p>
+        <button onclick="alert('Tez orada qo‘shimcha ma’lumotlar yuklanadi!')">Batafsil</button>
+    </div>
+    <div class="container" id="steps">
+        <h2>Umra bosqichlari</h2>
+        <p>Umra ibodatining muhim bosqichlari bilan tanishing.</p>
+        <div class="step-item">
+            <input type="checkbox" onclick="updateProgress()"> Ihram
+        </div>
+        <div class="step-item">
+            <input type="checkbox" onclick="updateProgress()"> Tavof
+        </div>
+        <div class="step-item">
+            <input type="checkbox" onclick="updateProgress()"> Sa’yi
+        </div>
+        <div class="step-item">
+            <input type="checkbox" onclick="updateProgress()"> Tahallul
+        </div>
+        <div class="progress-bar">
+            <div class="progress" id="progress">0%</div>
+        </div>
+    </div>
+    <div class="container" id="duas">
+        <h2>Duo va Zikrlar</h2>
+        <p>Umra davomida o‘qilishi tavsiya etilgan duo va zikrlar.</p>
+        <h3>Allohim, umramni qabul etgin!</h3>
+        <ul>
+            <li>Subhanalloh</li>
+            <li>Alhamdulillah</li>
+            <li>Allohu Akbar</li>
+            <li>La ilaha illallah</li>
+            <li>Astaghfirullah</li>
+        </ul>
+    </div>
+    <div class="container" id="tips">
+        <h2>Foydali maslahatlar</h2>
+        <p>Umra sayohatingizni oson va qulay qilish uchun foydali maslahatlar.</p>
+        <ul>
+            <li>Ibodatlarni ixlos bilan ado eting.</li>
+            <li>Tozalik va gigiyena qoidalariga rioya qiling.</li>
+            <li>Juda ko‘p suyuqlik iching va o‘z sog‘lig‘ingizni nazorat qiling.</li>
+            <li>Boshqa ziyoratchilarga hurmat bilan munosabatda bo‘ling.</li>
+            <li>Makkada va Madinada harakatlanish qoidalariga amal qiling.</li>
+        </ul>
+    </div>
+    <div class="container" id="services">
+        <h2>Xizmatlarimiz</h2>
+        <p>Biz Umra sayohati uchun maxsus paketlar, mehmonxona bronlash va yo‘lboshchilik xizmatlarini taqdim etamiz.</p>
+        <div class="icons">
+            <div class="icon-item">
+                <ion-icon name="airplane"></ion-icon>
+                <p>Parvozlar: Har kuni 3 ta reys</p>
+                <p>Yo‘lga tushish vaqti: 06:00, 12:00, 18:00</p>
+                <p>Chipta narxi: 800$</p>
+            </div>
+            <div class="icon-item">
+                <ion-icon name="bus"></ion-icon>
+                <p>Avtobus xizmati: 24/7 mavjud</p>
+                <p>Yo‘lga tushish vaqti: Har 2 soatda</p>
+                <p>Chipta narxi: 50$</p>
+            </div>
+            <div class="icon-item">
+                <ion-icon name="bed"></ion-icon>
+                <p>Mehmonxona: 3, 4, 5 yulduzli</p>
+                <p>Joy band qilish: Oldindan buyurtma</p>
+                <p>Kunlik narx: 100$ dan boshlab</p>
+            </div>
+        </div>
+    <div class="container">
+        <h2>Bizning joylashuvimiz</h2>
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3724.2020309219074!2d39.82618181535768!3d21.4224875857775!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjHCsDI1JzE5LjAiTiAzOcKwNDknMzUuMiJF!5e0!3m2!1sen!2sus!4v1646174122137" 
+            allowfullscreen="" loading="lazy">
+        </iframe>
+    </div>
+    <script>
+        function updateProgress() {
+            let checkboxes = document.querySelectorAll('#steps input[type="checkbox"]');
+            let checkedCount = Array.from(checkboxes).filter(cb => cb.checked).length;
+            let percentage = (checkedCount / checkboxes.length) * 100;
+            let progressBar = document.getElementById('progress');
+            progressBar.style.width = percentage + '%';
+            progressBar.textContent = Math.round(percentage) + '%';
+            progressBar.style.backgroundColor = checkedCount > 0 ? 'green' : 'red';
+        }
+    </script>
+</body>
+</html>

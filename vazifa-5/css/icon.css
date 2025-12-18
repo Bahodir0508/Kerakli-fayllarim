@@ -1,0 +1,70 @@
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+.hover {
+	background-image: url(https://mir-s3-cdn-cf.behance.net/project_modules/fs/02b374101705095.5f24d5db1096f.gif);
+}
+
+.hover {
+	width: 100vw;
+	height: 100vh;
+	background-color: grey;
+	display: flex;
+	justify-content: center;
+}
+
+button, p {
+	width: 160px;
+	height: 80px;
+	margin-top: 300px;
+	font-size: 2rem;
+	margin-left: 30px;
+	cursor: pointer;
+}
+
+.button1:hover {
+	transition: width 1s;
+	width: 320px;
+	height: 180px;
+	border-radius: 20px;
+	border: none;
+	text-decoration: none;
+	background-image: url(https://cdn.dribbble.com/users/1726478/screenshots/3781908/car-dealer-loader-gif.gif);
+	box-shadow: 2px 2px 20px 2px;
+	color:	skyblue;
+	transform: rotate(-20deg);
+	
+}
+
+
+
+.hover > .button2:active {
+	transition: width 1s;
+	width: 320px;
+	height: 320px;
+	border-radius: 50%;
+	background-image: url(https://cdn-images-1.medium.com/fit/t/1600/480/1*AmI9wRbXrfIWGESx6eEiTw.gif);
+	border: none;
+	text-decoration: none;
+	box-shadow: 2px 2px 20px 2px;
+	color:	skyblue;
+	text: none;
+}
+
+p {
+	width: 160px;
+	height: 80px;
+	margin-top: 300px;
+	font-size: 2rem;
+	margin-left: 30px;
+	cursor: pointer;
+}
+
+.hover > p > .button3 a:link {
+	cursor: pointer;
+	color: red;
+}
+

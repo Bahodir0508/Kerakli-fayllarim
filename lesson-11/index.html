@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style type="text/css">
+		body{
+			background-color: rgb(70, 70, 70);
+		}
+		#logo{
+			text-align: center;
+			font-size: 70px;
+			font-family: fantasy;
+			color: whitesmoke;
+		}
+		#nav{ text-align:center; }
+		#nav a:link, #nav a:visited{
+			text-decoration: none;
+			font-size: 45px;
+			padding: 25px;
+			margin: 15px;
+			color: ghostwhite;
+			font-family: arial;
+		}
+		#nav a:hover{
+			background-color: grey;
+		}
+		#nav a:active{
+			color: red;
+		}
+		#t1{
+			width: 90%;
+			margin: 70px;
+		}
+		#t1 td:nth-child(1){
+			width: 25%;
+		}
+		#l1{
+			list-style-type: none;
+			padding: 0px;
+			font-size: 30px;
+			color: ghostwhite;
+			background-color: rgb(100, 100, 100);
+			text-align: center;
+			padding: 10px;
+		}
+		#l1 li{
+			padding: 10px;
+		}
+		#l1 li:hover{
+			background-color: rgb(80, 80, 80);
+		}
+		#l1 li:active{
+			color: red;
+		}
+		#t1 td:nth-child(2){
+			padding: 30px;
+			color: whitesmoke;
+		}
+		#t1 td:nth-child(2) h1{
+			text-align: center;
+			font-size: 45px;
+		}
+		#t1 td:nth-child(2) p{
+			font-size: 25px;
+		}
+		#t1 td:nth-child(2) img{
+			width: 300px;
+		}
+		
+	</style>
+</head>
+<body>
+	<h1 id="logo">Logo</h1>
+	<h1 id="nav">
+		<a href="#">Home</a>
+		<a href="#">About</a>
+		<a href="#">Contact</a>	
+	</h1>
+	
+	<table id="t1">
+		<tr>
+			<td>
+				<ul id="l1">
+					<li onclick="document.location = 'first_page1.html#logo'">Link</li>
+					<li onclick="document.location = 'first_page1.html#nav'">Link</li>
+					<li>Link</li>
+					<li>Link</li>
+					<li>Link</li>
+					<li>Link</li>
+				</ul>
+			</td>
+			<td>
+				<h1>Heading</h1>
+				<p>
+					Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+					tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+					quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+					consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+					cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+					proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+				</p>
+				<img src="img/limur.png">
+			</td>
+		</tr>
+	</table>
+</body>
+</html>

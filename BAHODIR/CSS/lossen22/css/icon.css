@@ -1,0 +1,57 @@
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+.container {
+	max-width: 1280px;
+	min-height: 100vh;
+	background-color:#f1f1;
+	margin: auto;
+	border: 3px solid red;
+}
+
+.card-wrapper {
+	padding: 20px;
+	padding-top: 100px;
+	display: flex;
+	flex-wrap: wrap;
+	border: 2px solid red;
+}
+
+.card {
+	
+	width: calc(100%/4 - 30px);
+	box-shadow: 0 0 6px black;
+	margin: 15px;
+	border-radius: 10px;
+	overflow: hidden;
+	background-color: #fff;
+
+}
+
+.card .hoverable-image {
+	border: 1px solid green;
+	height: 160px;
+	overflow: hidden;
+	background-image: url(https://i.ytimg.com/vi/CunYrxoK0eM/hqdefault.jpg);
+}
+
+.card .hoverable-image img {
+	border: 10px solid  black;
+	height: 100%;
+	object-fit: cover;
+	transition: all .1;
+}
+
+.card .hoverable-image img:hover {
+	transform: scale(4.1);
+	filler: brightness;
+}
+.card-body {
+	padding: 30px;
+}
+
+
+

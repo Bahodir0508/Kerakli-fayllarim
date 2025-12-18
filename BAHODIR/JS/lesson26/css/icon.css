@@ -1,0 +1,27 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.card-wrapper {
+	display: flex;
+	max-width: 1600px;
+	margin: auto;
+	flex-wrap: wrap;
+}
+
+.card {
+	width: calc(100%4 - 20px);
+	margin: 10px;
+	height: 220px;
+	background-color: royalblue;
+	font-size: 2.4rem;
+	border-radius: 10px;
+	display: flex;
+	align-content: center;
+	justify-content: center;
+	color: yellow;
+	font-weight: 900;
+	
+}

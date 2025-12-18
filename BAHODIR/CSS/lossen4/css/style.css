@@ -1,0 +1,51 @@
+.box{
+	width: 400px;
+	height: 400px;
+	background:red;
+	border-width: 4px;
+	border-style: solid;
+	border-color:red;
+
+	border: 10px ridge orange;
+}
+
+.b{
+	border-radius: 50px;
+
+}
+
+.c{
+
+	border-radius: 50%;
+}
+	
+.d{
+	width: 400px;
+	height: 400px;
+	background:red;
+	border-width: 4px;
+	border-style:solid;
+	border-color:red;
+	border: 10px  ridge orange;
+	border-top-left-radius: 50px;
+	border-bottom-right-radius: 50px;
+}
+.e{
+
+	border: 10px ridge orange;
+	border-top-left-radius:150%;
+}
+
+.f{	
+	border-radius: 40px;
+}
+
+.g{
+	border-top-left-radius: 150%;
+	border-bottom-right-radius: 150%;
+}
+.h{
+	border-top-left-radius: 35%;
+	border-top-right-radius:35% ;
+}
+

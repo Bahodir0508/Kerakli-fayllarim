@@ -1,0 +1,20 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.full-container {
+    height: 1780px;
+}
+
+.full-container > h1 {
+    margin: 20;
+    text-align: center;
+}
+
+.full-container img  { 
+    width: 1519px;
+    height: 100vh;
+    filter: contrast(150%);
+}

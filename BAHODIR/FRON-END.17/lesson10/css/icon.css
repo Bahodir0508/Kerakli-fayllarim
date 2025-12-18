@@ -1,0 +1,56 @@
+* {
+	margin: 0;
+	padding: ;
+	box-sizing: border-box;
+	perspective: 800px;
+}
+
+.main-title {
+	text-align: center;
+	font-size: 3rem;
+	padding: 40px 0;
+}
+
+.apple-card {
+	display: block;
+	width: 320px;
+	height: 500px;
+	box-shadow: 0 0 20px gray;
+	border-radius: 20px;
+	margin: auto;
+	position: relative;
+	transition: transform .4s linear;
+}
+
+.apple-card span {
+	width: 100%;
+	height: 100%;
+	border-radius: inherit;
+	position: absolute;
+	top: 0;
+	left: 0;
+	font-size: 4rem;
+	transition: z-index 0s .2s linear;
+	padding: 20px;
+}
+
+.apple-card .back {
+	background-color: red;
+	z-index: 1;
+	transform: rotateY(180deg);
+}
+
+.apple-card .front {
+	background-color: #008800;
+	text-align: center;
+	padding-top: 50px;
+	z-index: 2;
+}
+
+#apple_id:checked + .apple-card {
+	transform: rotateY(180deg);
+}
+
+#apple_id:checked + .apple-card .back {
+	z-index: 2;
+}

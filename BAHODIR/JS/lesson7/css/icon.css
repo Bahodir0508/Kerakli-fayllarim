@@ -1,0 +1,123 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.container {
+	max-width: 1280px;
+	min-height: 100vh;
+	background-color: #5AFFEC;
+	margin: auto;
+
+}
+
+.main-title {
+	font-size: 4rem;
+	text-align: center;
+
+}
+
+
+
+[class*=w-] {
+	background-color: #FF430A;
+	height: 50px;
+	margin: 20px auto;
+	border-radius: 10px;
+
+}
+
+.w-400 {
+	width: 400px;
+	
+}
+
+.w-600 {
+	width: 600px;
+}
+
+.w-800 {
+
+	width: 800px;
+}
+
+.w-1000 {
+	width: 1000px;
+}
+
+.w-400 {
+	animation: w-1 2s linear infinite alternate;}
+
+
+.w-600 {
+	animation: w-1 2s linear infinite alternate;}
+
+
+.w-800 {
+	animation: w-1 2s linear infinite alternate;}
+
+
+.w-1000 {
+	animation: w-1 2s linear infinite alternate;
+/*	
+	animation-name:kengayish ;
+	animation-duration: 2s;
+	animation-fill-mode: forwards;
+	animation-direction:alternate;
+	animation-iteration-count: infinite;
+	animation-timing-function: cubic-bezier(.17, .67, .46,-0.79);
+	*/
+}
+
+
+@keyframes w-1 {
+	100% {
+		width: 100px;
+	}
+}
+
+
+@keyframes w-2 {
+	100% {
+		width: 100px;
+	}
+}
+
+@keyframes w-3 {
+	100% {
+		width: 100px;
+	}
+}
+
+
+@keyframes w-4 {
+	100% {
+		width: 100px;
+	}
+}
+
+@keyframes kengayish {
+	from {
+		width: 100px;
+	}
+	to {
+		width: 1000px;
+	}
+
+
+	0% {
+		background-color: red;
+	    border-radius: 2px;
+	}
+
+	50% {
+		width: 1000px;
+	}
+
+	100% {
+		background-color: green;
+		border-radius: 30px;
+		width: 10px;
+	}
+}

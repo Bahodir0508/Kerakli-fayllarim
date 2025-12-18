@@ -1,0 +1,142 @@
+
+* {
+	margin: 0;		
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.contianer {
+	max-width: 1280px;
+	margin: auto;
+	padding: 20px;
+	padding-bottom: 900px;
+}
+
+.main-title {
+	font-size: 65px;
+	text-align: center;
+	padding: 20px;
+}
+
+.box-wrapper {
+	overflow: hidden;
+}
+
+.box {
+	background-color: #d1d1d1;
+	margin: 10px;
+	padding: 15px;
+	width: calc(100%/3 - 20px);
+	float: left;
+	border-radius: 16px;
+}
+
+.box > h1 {
+	text-align: center;
+	margin-bottom: 18px;
+}
+
+.box > p {
+	font-size: 22px;
+	text-align: justify;
+}
+
+/*Psevdo Class*/
+
+.box:hover {
+	background-color: #1a2b3c;
+}
+
+.mt-80 {
+	margin-top: 80px;
+}
+
+.radius {
+	width: 400px;
+	height: 300px;
+	border-radius: 3px solid grey;
+	background-color: burlywood;
+	font-size: 50px;
+	text-align: center;
+	padding-top: 80px;
+	margin: 30px;
+	border: 2px solid grey;
+}
+
+.radius-1 {
+	border-radius: 50px;	
+}
+
+.radius-2 {
+	border-radius: 30%;
+}
+
+.radius-3 {
+	height: 400px;
+	border-radius: 50%;
+}
+
+.radius-4 {
+	width: 400px;
+	border-top-left-radius: 30%;
+	border-top-right-radius: 30%;
+}
+
+.radius-5 {
+	width: 300px;
+	border-top-left-radius: 30%;
+	border-top-right-radius: 50%;
+	border-bottom-right-radius: 25%;
+	border-bottom-left-radius: 60%;
+}
+
+.mark {
+	width: 100px;
+	height: 100px;
+	margin-left: 40px ;
+	border: 200px solid red;
+	border-bottom-color: #ffffff;
+	border-top-color: #ffffff;
+	border-radius: 100px;
+	box-sizing: content-box;
+}
+
+.mark:hover {
+	background-color: black;
+	border-radius: 50%;
+}
+
+h2 {
+	margin: 20px;
+}
+
+/* Class nomli qiymatga ega bo'lsa*/ 
+
+h3[data="red"] {
+	background-color: red;
+}
+
+/* with probel */
+h3[class~=blue] {
+	color: blue;
+}
+
+/* blue so'zi bila boshlangan bo'lsa (defis) */
+h3[class|=blue] {
+	color: blue;
+}
+
+/*blue so'zi bilan boshlansa*/
+h3[class^=blue] {
+	color: blue;
+}
+
+/*blue so'zi bilan tugasa*/
+h3[class$=blue] {
+	border: 8px solid blue;
+	border-top-left: dotted ;
+}
+
+h3[class*=blue] {
+	text-align: center;
+}

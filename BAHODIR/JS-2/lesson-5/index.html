@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Document</title>
+</head>
+<body>
+ <script>
+  // let person = new Object()
+  // person.name = 'behruz'
+  // person.age = '31'
+
+  // console.log(person.age)
+  // console.log(person['age'])
+
+  let person = {
+   name: 'Behruz',
+   surname: 'Sobirov',
+   age: '30',
+   obshiy: function(){
+    let salom = () => console.log(this.name + ' ' + this.surname)
+    salom()
+   }
+  }
+
+  person.obshiy()
+
+  let person = {
+   name: 'Behruz',
+   surname: 'Sobirov',
+   age: '30',
+  }
+
+  console.log(Object.keys(person))
+  console.log(Object.values(person))
+  console.log(Object.entries(person))
+ </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif; /*bu yerda bodyga shirft berilgan */
+}
+
+.card {
+    background: white; /*Bu yerda cardga background berilgan */
+    padding: 16px; /*cardga padding-16px berilgan*/
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    border-radius: 8px; /*cardga border berilgan bu border elemtga qirrasini olib tashlaydi*/
+    width: 25%; /*cardga kenglik berilgan bu yerda*/
+    text-align: center; /*bunda cardni qanday joylashtirish berilgan yani cennterga joylashtir degan */
+    transition: transform 0.3s ease-in-out, border 0.3s ease-in-out;
+    border: 3px solid transparent; /*border berilgan 3px */
+}
+
+.card:hover {
+    transform: scale(1.05); /*bu yerda card hover bo'lganda kattaysin deyilgan */
+    border: 3px solid blue; /*hover bo'lganda 3px solid blue bo'lsin */
+}
+
+.blur-image {
+    width: 100%; /*bu yerda rasmga kenglik berilgan cardni butunlay egallasin deb*/
+    height: 100%; /*bu yerda rasmga balandlik berilgan cardni butunlay egallasin deb*/
+    object-fit: cover;
+    border-radius: 8px; /*qirrasinni kesib tashlaydi border-radiusda*/
+    filter: blur(5px); /*blur berilgan rasmni hira qilib beradi*/
+    transition: filter 0.3s ease-in-out;
+}
+
+.card:hover .blur-image {
+    filter: blur(0); /*bunda cardni ichidagi rasm hover bo'lganda blur no'l bo'lsin 
+    keyin rasm o'z holida ko'rinsin deyigan  */                                                                       e                                */
+}

@@ -1,0 +1,55 @@
+/** {
+	margin: 0px;
+	padding: 0px;
+}
+
+.dd {
+	width: 30%;
+	height: 400px;
+	background-color: lightblue;
+	border: 0.08 solid black;
+	display: inline-block;
+	margin: auto;
+}
+
+#d0 {
+	min-width: 580px;
+	max-width: 780px;
+	width: 80%;
+	margin: auto;
+	border: 1px solid black;
+}*/
+
+img {
+	width: 200px;
+	height: 200px;
+}
+
+
+#d0 img {
+	width: 10vh;
+	vertical-align: middle;
+}
+
+p {
+	text-decoration: underline overline;
+	font-size: 2rem;
+	/*text-transform: uppercase;*/
+	/*text-transform: lowercase;*/
+	text-transform: capitalize;
+	text-indent: 3rem;
+	letter-spacing: 0.4rem;
+	line-height: 1.5;
+	word-spacing: 2rem;
+	white-space: wrap;
+}
+
+h1 {
+	font-size: 9rem;
+	text-align: center;
+	letter-spacing: 1rem;
+	font-family: algerian;
+	color: whitesmoke;
+	text-shadow: 10px 2px 2px  black;
+}
+

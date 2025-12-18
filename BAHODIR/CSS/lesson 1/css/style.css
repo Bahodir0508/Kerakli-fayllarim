@@ -1,0 +1,77 @@
+h1 {
+	color: red;	
+}
+
+.qizil {
+	color: red;
+}
+
+.yashil {
+	color: green;
+}
+
+.kok{
+	color: blue;
+}
+
+.kulrang {
+	color: gray;
+}
+.matn {
+	color: red;
+}
+h1{
+	background: yellow;
+}
+span{
+	background: yellow;
+}
+.cube{
+	winth: 200px;
+	height: 200px;
+	background: yellow;
+	}*/
+h1{
+	color: black;
+}
+
+.purple{
+ background: purple;
+}
+
+
+.blue{
+ 	background: blue;
+}
+
+.lightblue{
+	background: lightblue;
+}
+
+.hotpink{
+	background: hotpink;
+}
+
+.lightgrey{
+	background: lightgray;
+}
+
+.orange{
+	background: orange;
+}
+
+.red{
+	background: red;
+}
+
+.yellow{
+	background: yellow;
+}
+
+.voilet{
+	background: violet;
+}
+
+.brown{
+	background: brown;
+}

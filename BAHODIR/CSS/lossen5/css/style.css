@@ -1,0 +1,41 @@
+
+ 
+@import url('https://fonts.googleapis.com/css2?family=Bungee+Spice&display=swap');
+@font-face{
+	font-family: 'BungeeSpice';
+	src: url(../fonts/BungeeSpice.ttf);
+}
+*{
+	padding: 5px;
+	margin: 0px;
+
+}
+.box{
+	width: 95%;
+	height: 1000px;
+	border-width: 4px;
+	border-style: solid;
+	border-color: black;
+	border-radius: 80px;
+}
+
+
+h1{
+	
+	text-align: center;
+	color: red;
+	font-size: 50px;
+}
+h2{
+
+	font-family: 'lobster'cursive;
+	text-align: center;
+	color: red;
+	font-size: 40px;
+}
+h3{
+
+	background: yellow;
+	color: black;
+
+}

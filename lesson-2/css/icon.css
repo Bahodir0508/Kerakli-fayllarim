@@ -1,0 +1,25 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.p-tegi{
+
+	font-family: cursive;
+	border: 1px solid red;
+}
+
+.p-tegi:hover {
+	background-color: green;
+	color: white;
+}
+
+.h-tegi {
+	width: 200px;
+	height: 200px;
+	margin: auto;
+	border-color: royalblue;
+	font-family: cursive;
+	border: 1px solid red;
+}

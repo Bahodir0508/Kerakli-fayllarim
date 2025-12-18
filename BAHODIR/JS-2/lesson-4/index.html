@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            width: 200px;
+            height: 200px;
+            background: red;
+            position: absolute;
+            left: calc(100% - 219px);
+            margin: 19px;
+          	clip-path: circle(55%);
+         	clip-path: polygon(50% 0%, 90% 20%, 100% 60%, 75% 100%, 25% 100%, 0% 60%, 10% 20%
+        }
+
+       .l {
+            float: left;
+        }
+
+        .r {
+            float: right;
+        }
+
+        .clear {
+            content: '';
+            display: table;
+            clear: both;
+        }
+
+        .ff {
+            position: fixed;
+            left: 250px;    
+        }
+
+        .ss {
+            position: sticky;
+            top: 100px; 
+            background: rgba(0, 0, 0, 1);
+            color: #fff;
+            backdrop-filter: blur(20px);
+            filter: blur(20px);
+        }
+    </style>
+</head>
+
+<body>
+        <div class="box l"></div>
+
+   
+    <script>
+/*
+        // bu oldingi darsdagi vazifalar
+
+        let numbers = [1, 2, 3, 4];
+
+        // map 
+        function myMap(array, chaqiruv) {
+            let result = [];
+            for (let i = 0; i < array.length; i++) {
+                result.push(chaqiruv(array[i]));
+            }
+            return result;
+        }
+
+        let doubled = myMap(numbers, function(num) {
+            return num * 2;
+
+        });
+        console.log(doubled);
+
+        // filter
+        function myFilter(array, chaqiruv) {
+            let result = [];
+            for (let i = 0; i < array.length; i++) {
+                if (chaqiruv(array[i])) {
+                    result.push(array[i]);
+                }
+            }
+            return result;
+        }
+
+        let filtered = myFilter(numbers, function(num) {
+            return num > 2;
+        });
+
+        console.log(filtered);
+*/
+        // map bu arraydagi har bir index ni filtrlaydi bunda filtrga  oxshap faqat hohlaganimizni ozini omimiz bunda qanaqa shart berishimizdan qatiy naxar console da chqadi agar qaysidir element shartga togri kelmasa false bolib chqadi
+
+       	let numbers = [1, 2, 3, 4, 5];
+        let doubled = numbers.map(number => number * 2);
+        console.log(doubled); // [2, 4, 6, 8, 10]
+
+
+        // filter - array larni filtrlap yangi massiv yaratadi
+/*
+        let numbers = [1, 2, 3, 4, 5];
+        let evenNumbers = numbers.filter(number => number % 2 === 0);
+        console.log(evenNumbers); // [2, 4]
+*/
+        // reduce - 4tagacha argument qabul qiladi bular
+        // accumulator - qiymatlarni oziga toplaydi 
+        // currentValue - hozirgi qiymat
+        // currentIndex - hozirgi index
+        // array - muxum bolmagan kam ishlatiladigan argument, hozirgi malumotlar otadigan massiv
+
+        // bu misolda reduce da bir arrayni ichidagi har bir valueni bir biriga qoship chiqyapmiz bu degani 1+2+3+4+5 bunda accumulator ishlatyapmiz bu har bir yangi qiymatni ozida saqlab qolyapti va current value har bir value ishlatilgandan keyn keyingisiga otgan value lar, 0 degani 0 index dan boshlansiz degani
+/*
+        let numbers = [1, 2, 3, 4, 5];
+        let sum = numbers.reduce((accumulator, currentValue) => accumulator + currentValue, 0);
+        console.log(sum); // 15
+*/
+
+        // forEach - bunda biz har bir elementlarga aloxidadan tasir qiladigan elementlarga aloxidadan funksiya bersak boladi
+/*
+        let numbers = [1, 2, 3, 4, 5];
+        numbers.forEach(number => {
+
+        console.log(number * 2);
+
+        }); // Output: 2 4 6 8 10
+*/
+        // find - bu berilgan shartga togri kelgan birinchi elementni oladi
+/*
+        let numbers = [1, 2, 3, 4, 5];
+        let firstEven = numbers.find(number => number % 2 === 0);
+        console.log(firstEven); // 2
+*/
+        // some - berilgan elementlar ichida xech bolmaganda bittasi shartga togri kelsa true qaytarad
+/*        
+		let numbers = [1, 2, 3, 4, 5];
+        let hasEven = numbers.some(number => number % 2 === 0);
+        console.log(hasEven); // true
+*/
+        // every - berilgan shartga hamma elementlar togri kelsa keyin true qaytaradi
+/*
+        let numbers = [2, 4, 6, 8, 10];
+        let allEven = numbers.every(number => number % 2 === 0);
+        console.log(allEven); // true
+*/
+        // includes - tarkibida borligini tekshirish
+/*
+        let numbers = [1, 2, 3, 4, 5];
+        let containsThree = numbers.includes(3);
+        console.log(containsThree); // true
+*/
+/*      
+		let sentence = "Men bugun It Schoolga bordim";
+        let hasQuick = sentence.includes("bordim");
+        console.log(hasQuick); // true
+*/
+
+        // search box
+/*
+        let data = [
+            { title: 'Result 1', description: 'Description for result 1' },
+            { title: 'Result 2', description: 'Description for result 2' },
+            { title: 'Result 3', description: 'Description for result 3' },
+            { title: 'Another result', description: 'Description for another result' },
+        ];
+
+        // tepadagi obyektlarni render qilish fa bu funksiyada results degan argument bor bu argumentni maqsadi tepadagi datani qiymatlarini filtrlangan yoki hammasini chiqarishda ishlatiladi
+
+
+        function renderResults(results) {
+
+            // results bu html dagi div shu divni ichida elementlarimiz render bolip turadi
+
+            let resultsContainer = document.getElementById('results');
+
+            // bu joyda biz <div class="result-item"></div> ochip uni ichiga h3 va p qoyip datadagi title va descriptiondi render qilamz natija websaytda korinishi uchun
+
+            resultsContainer.innerHTML = '';
+
+            // bu joyda biz for eachni ishlatamiz chunki bizda bir xil takrorlanuvchi elementlarimiz bor va har bir element uchun aloxida div va class qoship kodga yana kamida yana 10 15 ta va chekisz funksiya qoshmaslik uchun for each bilan har biriga bitta narsani aloxidadan qollaymiz
+
+            results.forEach(result => {
+
+                // elementlar yaralishi result item clasi bor div yaratilip uni ichiga h3 va p qoyildi va datadagi obyektlarni joyladik
+
+                let resultItem = document.createElement('div');
+                resultItem.classList.add('result-item');
+                resultItem.innerHTML = <h3>${result.title}</h3><p>${result.description}</p>;
+
+                // ohirida resultscontainer ga appendChild yangi render qildik natija chiqishi uchun
+
+                resultsContainer.appendChild(resultItem);
+            });
+        }
+
+        // natijani filtrlash uchun ishlatiladigan funksiya
+
+        function filterResults() {
+
+            // bu joyda biz html dagi inputni valuesini olip uni ishlashga osson bolishi uchun kichkina harflarga otkazyapmiz
+
+            let query = document.getElementById('input').value.toLowerCase();
+
+            // endi bu yerda biz natijalarni filtrlaymiz yangi item degan obyektni title ga berilgan matn yoki raqam tarkibida borligiga tekshiryapmiz va tekshirish tepada korilganday includes() bilan tekshirilyati
+
+
+            let filteredResults = data.filter(item => item.title.toLowerCase().includes(query));
+
+            // ohirida render bolgan natijani biz tepadagi funksiya yangi hmtl ga render qilishi kerak bolgan funksiyaga argument sifatida kirgazyapmiz
+
+            renderResults(filteredResults);
+        }
+
+        // bu obshiy render bu bolmasa oddiy default holatda natijalar korinmaydi qidirmaguncha
+        renderResults(data);*/
+    </script>
+</body>
+
+</html>

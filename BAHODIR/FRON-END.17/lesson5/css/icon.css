@@ -1,0 +1,126 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.main-title {
+    font-size: 4.5rem;
+    text-align: center;
+    /*text-transform: uppercase;*/
+}
+
+.box {
+    float: left;
+    margin: 20px;
+    width: calc(100%/3 - 40px);
+    height: 300px;
+    border: 3px solid;
+}
+
+.radial-1 {
+    background-image: radial-gradient(red, green);
+}
+
+
+.radial-2 {
+    background-image: radial-gradient(red, greenyellow, blue);
+}
+
+.radial-3 {
+    background-image: radial-gradient(
+        red 20%,
+        greenyellow 20% 60%,
+        blue 60%   
+    );
+}
+
+.radial-4 {
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    background-image: radial-gradient(
+        /*circle farthest-side,*/
+        circle closest-side,
+        red 20%,
+        greenyellow 20% 60%,
+        blue 60%
+    );
+
+}
+
+.radial-5 {
+    width: 500px;
+    background-image: radial-gradient(
+        /*circle farthest-side,*/
+        circle closest-side,
+        red 20%,
+        greenyellow 20% 60%,
+        blue 60%
+    );
+}
+
+.radial-6 {
+    background-image: radial-gradient(
+        circle closest-side,
+        red 50%,
+        greenyellow 50%,
+    );
+    background-size: 50%, 50%;
+/*    background-position: -10%, -10%;
+    background-repeat: no-repeat;*/
+}
+
+.radial-7 {
+    background-image: repeating-radial-gradient(
+        /*circle closest-side*/
+        red 0 10%,
+        greenyellow 10% 20%
+    );
+}
+
+.radial-8 {
+    background-image: linear-gradient(
+        transparent 50%,
+        green 50%
+    ),
+    repeating-radial-gradient(
+        circle closest-side,
+        red 0% 10%,
+        greenyellow 10% 20%
+    )
+}
+
+.radial-9 {
+    background-image: conic-gradient(red, greenyellow);
+}
+
+.radial-10 {
+    background-image: conic-gradient(red, greenyellow, blue);
+}
+
+.radial-11 {
+    background-image: conic-gradient(
+        red 120deg,
+        greenyellow 120deg 240deg,
+        blue 240deg
+    );
+}
+
+.radial-12 {
+    background-image: conic-gradient(
+        red calc(1turn/3),
+        greenyellow .3333turn .6666turn,
+        blue .6666
+    );
+}
+
+.radial-13 {
+    background-image: conic-gradient(
+        red 60deg,
+        greenyellow 60deg 180deg,
+        blue 180deg 300deg,
+        red 300deg
+    );
+    border-radius: 50%;
+}

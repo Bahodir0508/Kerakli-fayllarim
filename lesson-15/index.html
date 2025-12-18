@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="css/icon.css">
+</head>
+<body id="b1">
+	<form>
+		<fieldset>
+			<legend>Family key</legend>
+			<input type="text" name="" placeholder="hello">
+			<br>
+			<textarea id="t1" rows="10" cols="30" placeholder="comment..."></textarea>
+			<button onclick="alert(document.getElementById('t1').value)">Click me</button>
+			<br>
+			<input list="list1">
+			<datalist id="list1">
+				<option value="Chrome">
+				<option value="Opera">
+				<option value="Safari">
+				<option value="FireFox">
+				<option value="Internet Explorer">
+			</datalist>
+		</fieldset>
+	</form>
+	<form>
+		<fieldset id="f1">
+			<legend>Family key</legend>
+			<input type="text" name="" placeholder="hello">
+			<br>
+			<textarea id="t1" rows="10" cols="30" placeholder="comment..."></textarea>
+			<button onclick="alert(document.getElementById('t1').value)">Click me</button>
+			<br>
+			<input list="list1">
+			<datalist id="list1">
+				<option value="Chrome">
+				<option value="Opera">
+				<option value="Safari">
+				<option value="FireFox">
+				<option value="Internet Explorer">
+			</datalist>
+		</fieldset>
+	</form>
+		<input list="list2" id="c1">
+			<datalist id="list2">
+				<option value="red">
+				<option value="green">
+				<option value="blue">
+				<option value="yellow">
+				<option value="black">
+			</datalist>
+		<button onclick="document.getElementById('b1').style.backgroundColor = 
+			document.getElementById('c1').value">Change</button>
+			<br>
+		<input type="color" onchange="document.getElementById('f1').style.backgroundColor = 
+			this.value">
+			<br><br>
+</body>
+</html>

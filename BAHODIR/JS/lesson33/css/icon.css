@@ -1,0 +1,37 @@
+
+.users-table {
+	font-size: 2rem;
+	margin: auto;
+}
+
+.users-table td,
+.users-table th {
+	padding: 6px 12px;
+}
+
+.users-table th {
+	text-transform: capitalize;
+}
+
+td[class*=dot-] {
+	position: relative;
+}
+
+td[class*=dot-]::after {
+	content: "";
+	width: 20px;
+	height: 20px;
+	border-radius: 50%;
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+}
+
+.dot-red::after {
+	background-color: red;
+}
+
+.dot-green::after {
+	background-color: green;	
+}

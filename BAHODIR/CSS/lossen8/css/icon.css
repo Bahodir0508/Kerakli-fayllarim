@@ -1,0 +1,68 @@
+
+
+/*.position:fixed;bu elemntni qotirib qoyadi
+position: sticky;
+
+*/
+/*.box{
+	width: 1000px;
+	height: 800px;
+	border:4px solid black;
+	position: relative;
+	left: 200px;
+	top: 200px;
+}
+.under{
+	width: 200px;
+	height: 200px;
+	background: red;
+	position: absolute;
+	left: calc(50% - 100px);
+	top: calc(50% - 100px`);
+}*/
+.box{
+
+ width:500px;
+ height:500px;
+ background:rgba(246, 46, 146, 0.5);
+ position: absolute;
+ left: 10px;
+ top: 10px;
+ text-align: center;
+}
+.box:hover{
+	background: red;
+
+}
+.box:active{
+	background: blue;
+}
+
+.b{
+
+ background:rgba(29, 223, 106, 0.5);
+ position: absolute;
+ left: 200px;
+ top: 200px;
+}
+.c{
+
+ background:rgba(31, 155, 208, 0.5);
+ position: absolute;
+ left: 400px;
+ top: 400px;
+}
+.d{
+
+ background:rgba(208, 208, 31, 0.5);
+ position: absolute;
+ left: 600px;
+ top: 600px;
+}
+.e{
+
+ background:rgba(31, 196, 208, 0.5);
+ position: absolute;
+ left: 800px;
+ top: 800px;
+}

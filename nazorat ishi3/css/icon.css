@@ -1,0 +1,125 @@
+body {
+	background-color: rgb(70, 70, 70);
+	font-family: cursive;
+	font-weight: bold;
+}
+
+#nav{text-align: center;}
+#nav a:link, #nava:visited {
+	text-decoration: none;
+	font-size: 45px;
+	padding: 45px;
+	margin: 15px;
+	color: ghostwhite;
+	font-family: cursive;
+	cursor: pointer;
+}
+
+#nav a {
+	color: white;
+	cursor: pointer;
+}
+
+#nav a:nth-child(1):hover {
+	color: blue;
+	filter: drop-shadow(8px 8px 10px blue);
+}
+
+#nav a:nth-child(2):hover {
+	color: red;
+	filter: drop-shadow(8px 8px 10px red);
+}
+
+#nav a:nth-child(3):hover {
+	color: yellow;
+	filter: drop-shadow(8px 8px 10px yellow);
+}
+
+#nav a:nth-child(4):hover {
+	color: #25BDD8;
+	filter: drop-shadow(8px 8px 10px #25BDD8);
+}
+
+#nav a:active {
+	color: red;
+}
+
+#t1 {
+	padding: 45px 0 45px 0;
+	width: 100%;
+	text-align: center;
+	background-attachment: fixed;
+	background-size: cover;
+}
+
+#t1 #td1 img {
+	width: 90%;
+	height: 800px;
+}
+
+#t2 {
+	width: 100%;
+}
+
+#t2 td:nth-child(1) {
+	width: 25%;
+	border: 1px solid red;
+}
+
+#td3:nth-child(1) {
+	width: 800px;
+	background-image: url(https://fullhdoboi.ru/wp-content/uploads/_ph/6/479442548.jpg);
+	background-repeat: no-repeat;
+	border: 1px solid black;
+}
+
+#rd3:nth-child(2) {
+	width: 800px;
+	background-image: url(https://img2.akspic.ru/crops/1/8/1/0/40181/40181-solnce-nebo-priroda-utro-poslesvechenie-1920x1080.jpg);
+	background-repeat: no-repeat;
+}
+
+#t4 #mtd4 {
+	width: 90%;
+}
+
+#t4 {
+	margin: 20px 0 40px 40px;
+}
+
+#t4 #mtd4 {
+	margin-left: 10px;
+	font-size: 24px;
+	color: white;
+}
+
+#t4 #mtd4 p:active {
+	color: red;
+}
+
+#t4 #mtd4 p:nth-child(1):hover {
+	color: red;
+	cursor: pointer;
+	filter: drop-shadow(8px 8px 10px red);
+}
+
+#t4 #mtd4 p:nth-child(2):hover {
+	color: yellow;
+	cursor: pointer;
+	filter: drop-shadow(8px 8px 10px yellow);
+}
+
+#t4 #mtd4 p:nth-child(3):hover {
+	color: blue;
+	cursor: pointer;
+	filter: drop-shadow(8px 8px 10px blue);
+}
+
+#t4 #mtd4 {
+	margin-left: 90px;
+	color: white;
+}
+
+#t4 #mtd4 a {
+	color: white;
+}

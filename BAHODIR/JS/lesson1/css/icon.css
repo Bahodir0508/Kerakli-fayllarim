@@ -1,0 +1,133 @@
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.container {
+	max-width: 100vw;
+	min-height: 100vh;
+	margin: auto;
+	text-align: center;
+	font-size: 2rem;
+	background-color: #222;
+	border:1px solid 0px 1px 2px rgba(0,255,255,0.5);
+}
+
+
+.button {
+	width: 800px;
+	height: 70px;
+	margin-top: 40px;
+	color:;
+	border-radius: 40px;
+	font-size: 2rem;	
+	
+}
+
+.button:hover {
+ 	box-shadow: 0px 1px 2px rgba(0,255,255,0.5), 
+              0px 2px 4px rgba(0,255,255,0.5), 
+              0px 4px 8px rgba(0,255,255,0.5), 
+              0px 8px 16px rgba(0,255,255,0.5);;
+	text-shadow: 0 0 6px red;
+	transform: translateY(-10px);
+	color: white;	
+	transition: .5s;
+	border:1px solid 0px 1px 2px rgba(0,255,255,0.5);
+}
+
+.salom {
+	width: 600px;
+	height: 50px;
+	border-radius: 40px;
+	font-size: 2rem;
+	border: 4px solid  0px 1px 2px rgba(0,255,255,0.5);
+}
+
+.salom:hover {
+  	box-shadow: 0px 1px 2px rgba(0,255,255,0.5), 
+              0px 2px 4px rgba(0,255,255,0.5), 
+              0px 4px 8px rgba(0,255,255,0.5), 
+              0px 8px 16px rgba(0,255,255,0.5);
+	text-shadow: 0 0 6px red;
+	transform: translateY(-10px);
+	color: white;
+	transition: .5s;
+	border: 1px solid  0px 1px 2px rgba(0,255,255,0.5) ;
+}
+
+img {
+	width: 400px;
+	height: 600px;
+	margin: auto;
+	transition: transform .6s;
+	border-radius: 50px;
+	box-shadow: 0px 1px 2px rgba(0,255,255,0.5), 
+              0px 2px 4px rgba(0,255,255,0.5), 
+              0px 4px 8px rgba(0,255,255,0.5), 
+              0px 8px 16px rgba(0,255,255,0.5);
+	
+}
+
+[src="../img/removed_on.png"] {
+	transform: translateY(-60px);
+	background-color: yellow;	
+}
+
+.off {
+	width: 140px;
+	height: 50px;
+	font-size: 1.5rem;
+	border: 4px solid  0px 1px 2px rgba(0,255,255,0.5);
+		
+	
+}
+
+
+#off:hover {
+	background-color: rgba(190,255,251);		
+	transform: translateY(-10px);
+	 box-shadow: 0px 1px 2px rgba(0,255,255,0.5), 
+              0px 2px 4px rgba(0,255,255,0.5), 
+              0px 4px 8px rgba(0,255,255,0.5), 
+              0px 8px 16px rgba(0,255,255,0.5);
+	text-shadow: 0 0 6px red;
+	color: red;
+	border-radius: 40px;
+	transition: .5s;
+
+}
+
+#off:active {
+	border: 4px solid red;
+
+}
+
+.on {
+	width: 140px;
+	height: 50px;
+	font-size: 1.5rem;
+	
+}
+
+#on:hover {
+	background-color: rgba(190,255,251);
+	transform: translateY(-10px);
+	box-shadow: 0px 1px 2px rgba(0,255,255,0.5), 
+              0px 2px 4px rgba(0,255,255,0.5), 
+              0px 4px 8px rgba(0,255,255,0.5), 
+              0px 8px 16px rgba(0,255,255,0.5);
+	text-shadow: 0 0 10px red;
+	color: red;
+	border-radius: 40px;
+	transition: .5s;
+	border: 4px solid  0px 1px 2px rgba(0,255,255,0.5) ;
+}
+
+#on:active {
+	border: 4px solid red;
+	
+}
+

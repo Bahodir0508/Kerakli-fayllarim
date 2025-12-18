@@ -1,0 +1,66 @@
+
+@import url(all.css);
+
+*{	
+ 	padding:10px;
+	margin: 0;
+}
+
+/*.fa-youtube{
+	color: red;
+}
+.fa-instagram {
+	color: red;
+
+}
+.fa-twitter{
+	color: royalblue;
+}
+
+
+
+.fa-xmark{
+  color: red;
+
+}
+.fa-google{
+	color: red;
+}
+.fa-apple{
+	color: royalblue;
+}*/
+h1{
+	width: 300px;
+	height: 30px	;
+	color: black;
+
+	
+}
+.fa-heart{
+
+	color: white;
+
+}
+.fa-xmark{
+ margin
+	color: black;
+}
+.fa-youtube{
+	color: red;
+}
+	
+
+.box{
+
+	width: 98%;
+	height:900px;
+	background-image: url(https://pictures.telegram-store.com/channels/delavoy-qizlar-xuliganka-rasmlar/12640_2021_07_25_1_.jpg);
+	background-repeat:no-repeat;
+	background-size: cover;
+	
+}
+
+.fa-heart{
+	color: red;
+}
+

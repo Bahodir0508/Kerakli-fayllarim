@@ -1,0 +1,51 @@
+
+
+.box {
+
+ width:1800px;
+ height:900px;
+ background:pink;
+ position:relative;
+ border:5px solid black;
+ left: 25px;
+ top: 25px;
+ 
+}
+.box:hover{
+	background: red;
+}	
+.box:active{
+	background: yellow;
+}
+.a {
+
+ width:1600px;
+ height:700px;
+ background:green;
+ position:relative;
+ border:5px solid black;
+ left:100px;
+ top:90px;
+
+}
+.s {
+	width: 1400px;
+	height: 500px;
+	background: blue;
+	border: 5px solid black;
+	position: relative;
+	top: 90px;
+	left: 90px;
+}
+.d {
+
+	padding:5px;
+	width: 93%;
+	height:90px;
+	display: block;
+	background: yellow;
+	border: 5px solid black;
+	margin:	40px;
+	text-align: center;
+
+}

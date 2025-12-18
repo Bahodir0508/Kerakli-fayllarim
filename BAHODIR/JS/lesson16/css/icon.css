@@ -1,0 +1,83 @@
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.container {
+	min-height: 100vh;
+	background-color: #00F3CF;
+}
+
+nav.sidebar {
+	width: 360px;
+	height: 100vh;
+	background-color: #00F3CF	;
+	box-shadow: 1px 0 20px #444;
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 999;
+	padding: 20px;
+	transition: widht .2s linear;
+	
+}
+
+nav.sidebar.close {
+	width: 80px;
+	
+}
+
+ul {
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	
+}
+
+ion-icon {
+	font-size: 2.4rem !important;
+	flex-shrink: 0;
+	
+}
+
+li {
+	list-style: none;
+	font-size: 2.4rem;	
+	color: #fff;
+	display: flex;
+	column-gap: 16px;
+	align-items: center;
+	margin: 10px 0px;
+	cursor: pointer;
+	width: 100%;
+	overflow: hidden;
+	
+}
+
+li.toggle {
+	margin-bottom: 40px;
+	justify-content: flex-end;
+	
+}
+
+nav.sidebar li.toggle ion-icon {
+	transition:rotate(.2s linear);
+}
+
+nav.sidebar li.toggle ion-icon:hover {
+	animation: shake .1s linear infinite alternate;
+}
+
+@keyframes shake {
+	100% {translate: 6px 0;}
+}
+
+nav.sidebar.close li.toggle ion-icon {
+transform: rotate(180deg);
+}
+li.log-out {
+	margin-top: auto;
+}

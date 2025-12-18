@@ -1,0 +1,183 @@
+body {
+	background-color: rgb(70, 70, 70);
+}
+
+
+#logo {
+	text-align: center;
+	font-size: 70px;
+	font-family: cursive;
+	color: whitesmoke;
+	cursor: pointer;
+}
+
+#logo:active {
+	color: red;
+}
+
+
+
+#nav{text-align: center;}
+#nav a:link, #nava:visited {
+	text-decoration: none;
+	font-size: 45px;
+	padding: 25px;
+	margin: 15px;
+	color: ghostwhite;
+	font-family: cursive;
+	cursor: pointer;
+}
+
+#nav #instagram:hover {
+	color: red;
+	filter: drop-shadow(8px 8px 10px red);
+}
+
+#nav #whatsapp:hover {
+	color: greenyellow;
+	filter: drop-shadow(10px 10px 10px greenyellow);
+}
+
+#nav #outline:hover {
+	color: blue;
+	filter: drop-shadow(10px 10px 10px blue);
+}
+
+#nav a {
+	color: white;
+	cursor: pointer;
+}
+
+#nav a:hover {
+	border-radius: 24px;
+	filter: drop-shadow(8px 8px 10px blue);
+}
+
+#nav a:active {
+	color: red;
+}
+
+#t1 {
+	width: 92%;
+	margin: 70px;
+}
+
+#t1 td:nth-child(1) {
+	width: 25%;
+}
+
+#mtd1{
+	width: 100%;
+	text-align: center;
+	padding: 30px;
+	border-spacing: 20px;
+}
+
+#mtd1{
+	background-image: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/bc282d7b-4271-4fc8-9ff3-e0fb89f57c2f/derie2y-9a2fe610-c635-4ae2-a2e0-c39e4ecc8ed2.jpg/v1/fill/w_1280,h_854,q_75,strp/bolu_tabiat_parki_by_snrozcn12_derie2y-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9ODU0IiwicGF0aCI6IlwvZlwvYmMyODJkN2ItNDI3MS00ZmM4LTlmZjMtZTBmYjg5ZjU3YzJmXC9kZXJpZTJ5LTlhMmZlNjEwLWM2MzUtNGFlMi1hMmUwLWMzOWU0ZWNjOGVkMi5qcGciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.JfeuqXbOe5Apv1lXcTYP-cN4fubvYorsJJDdxDo4N9I');
+	height: 500px;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	background-size: cover;
+}
+#mtd1 p {
+	margin: 20px;
+	color: white;
+	font-size: 24px;
+	}
+#mtd1 h1{
+	color: white;
+	font-size: 80px;
+}
+#mtd1 button{
+	border: 3px solid white;
+	background-color: rgba(0, 0, 0, 0);
+	padding: 20px;
+	font-size: 20px;
+	color: white;
+	font-weight: bold;
+}
+#mtd1 button:hover{
+	background-color: white;
+	color: grey;
+}
+#t2 #mtd2 {
+	height: 500px;
+	background-repeat: no-repeat;
+	border: 1px solid red;
+}
+#t2 #mtd2 img {
+	width: 600px;
+	height: 400px;
+	margin-left: 100px;
+	filter: blur(3px);
+}
+
+#t2 #mtd2 img:hover {
+	cursor: pointer;
+	filter: none;
+	filter: drop-shadow(8px 8px 10px gray);
+}
+
+#t2 #mtd2 p {
+	color: white;
+	font-size: 24px;
+	margin-left: 100px;			
+}
+
+#t3 #mtd3 {
+	width: 70%;
+}
+
+#t3 #mtd3 #instagram:hover {
+	color: red;
+	border-radius: 24px;
+	filter: drop-shadow(8px 8px 10px red);
+}
+
+#t3 a:link, #t3:visited {
+	font-size: 45px;
+	padding: 25px;
+	margin: 15px;
+	color: white;
+	cursor: pointer;
+}
+
+#t3 {
+	margin-left: 100px;
+	margin-top: 20px;
+}
+
+#t3 #mtd3 {
+	margin-left: 10px;
+	font-size: 24px;
+	color: white;
+}
+
+#t3 #mtd3 p:active {
+	color: red;
+}
+
+#t3 #mtd4 {
+	margin-left: 90px;
+	color: white;
+}
+
+#t3 #mtd4 a {
+	color: white;
+}
+
+#t3 #mtd4 #instagram:hover {
+	color: red;
+	filter: drop-shadow(8px 8px 10px red);
+}
+
+#t3 #mtd4 #whatsapp:hover {
+	color: greenyellow;
+	filter: drop-shadow(10px 10px 10px greenyellow);
+}
+
+#t3 #mtd4 #outline:hover {
+	color: blue;
+	filter: drop-shadow(10px 10px 10px blue);
+}

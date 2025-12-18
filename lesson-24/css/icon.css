@@ -1,0 +1,27 @@
+#hh {
+	font-size: 5rem;
+	text-align: center;
+	letter-spacing: 1vh;
+	text-shadow: 1vh 1vh 0.5vh red, -1vh -1vh 0.5vh green,  -1vh 1vh 0.5vh yellow, 1vh -1vh 0.5vh blue;
+}
+
+#d1 {
+	margin: auto;
+	width: 100vh;	
+	height: 20vh;
+	background-color: grey;
+	box-shadow: -1ch 1vh lightblue inset, 1vh 0vh ;	
+}
+
+#d3:hover {
+	transform: rotate(90deg);
+
+}
+
+body {
+	text-align: center;
+}
+
+img:hover {
+	transform: skew(60deg, 20deg);
+}

@@ -1,0 +1,17 @@
+#p1 {
+	color: black;
+	text-align: center;
+	font-size: 30px;
+	font-family: "system-ui",sans-serif;
+}
+
+.game {
+	display: flex;
+	justify-content: center;
+}
+
+#canvas {
+	border: 3px solid black;
+	background-color: #324a5f;
+	border-radius: 3px;
+}

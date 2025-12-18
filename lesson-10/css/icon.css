@@ -1,0 +1,112 @@
+body {
+	background-color: rgb(70, 70, 70);
+}
+
+
+#logo {
+	text-align: center;
+	font-size: 70px;
+	font-family: cursive;
+	color: whitesmoke;
+	cursor: pointer;
+}
+
+#logo:active {
+	color: red;
+}
+
+
+
+#nav{text-align: center;}
+#nav a:link, #nava:visited {
+	text-decoration: none;
+	font-size: 45px;
+	padding: 25px;
+	margin: 15px;
+	color: ghostwhite;
+	font-family: cursive;
+	cursor: pointer;
+}
+#nav a {
+	color: white;
+	cursor: pointer;
+}
+
+#nav a:hover {
+	background-color: grey;
+	border-radius: 24px;
+	filter: drop-shadow(8px 8px 10px blue);
+}
+
+#nav a:active {
+	color: red;
+}
+
+#t1 {
+	width: 92%;
+	margin: 70px;
+}
+
+#t1 td:nth-child(1) {
+	width: 25%;
+}
+
+#l1 {
+	list-style-type: none;
+	padding: 0px;
+	font-size: 30px;
+	color: whitesmoke;
+	font-family: cursive;
+	background-color: rgb(100, 100, 100);
+	text-align: center;
+	padding: 10px;
+}
+#l1 li {
+	padding: 10px;
+	display: flex;
+	justify-content: start;
+	cursor: pointer;
+}
+
+#l1 li:hover {
+	background-color: rgb(80, 80, 80);
+	border-radius: 20px;
+	filter: drop-shadow(8px 8px 10px blue);
+
+}
+
+#l1 li:active {
+	color: red;
+}
+
+#t1 td:nth-child(2){
+	padding: 30px;
+	color: whitesmoke;
+}
+
+#t1 td:nth-child(2) h1 {
+	list-style-type: none;
+	text-align: center;
+	font-size: 45px;
+}
+
+#t1 td:nth-child(2) h1:active {
+	color: red;
+}
+
+#t1 td:nth-child(2) p {
+	font-size: 35px;
+}
+
+#t1 td:nth-child(2) img {
+	width: 300px;
+	height: 250px;
+	margin: 0 10px 0 10px;
+	filter: blur(3px);
+}
+
+#t1 td:nth-child(2) img:hover {
+	cursor: pointer;
+	filter: none;
+	filter: drop-shadow(8px 8px 10px gray);
+}

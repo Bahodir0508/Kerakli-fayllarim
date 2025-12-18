@@ -1,0 +1,51 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.full-container {
+	max-width: 1800px;
+	height: 1270px;
+	background-color: #222;
+}	
+
+.full-container > h1 {
+	display: flex;
+	justify-content: center;
+	color: white;
+}
+
+.container,
+.container-bottom {
+	height: 500px;
+	display: flex;
+	justify-content: space-evenly;
+	margin-bottom: 30px;
+}
+
+.container > img,
+.container-bottom > img {
+	filter: drop-shadow(2px 2px 20px cyan);
+	cursor: pointer;
+}
+
+.container h1,
+.container-bottom h1 {
+	padding-top: 150px;
+	color: white;
+}
+
+p {
+	width: 50vw;
+	height: 200px;
+	position: relative;
+	margin: auto;
+	color: white;
+}
+
+p .lorem {
+	color: white;
+	display: flex;
+	justify-content: center;
+}

@@ -1,0 +1,58 @@
+/*
+*{
+	margin: 0;
+	padding: 0;
+
+}
+
+.box{
+	width: 1500px;
+	height: 800px;
+	color: #fff;
+	background-image: url('../images/romantic-couple.jpg');
+	background-size: 100% 100% !important;
+	background-position: center !important;
+	background-repeat: no-repeat !important;
+	background-attachment: fixed;
+	border: 4x solid red;
+
+}
+.a{
+	background: url(https://images.wallpapersden.com/image/download/4k-talking-to-the-moon_a2pubmuUmZqaraWkpJRobWllrWdma2U.jpg);
+}
+.b{
+	background: url(https://wallpaper.dog/large/20537488.jpg);
+}
+.c{
+	background: url(https://i.pinimg.com/736x/19/c1/ee/19c1ee1cf4832fd108b8160e6089da8d.jpg);
+}
+.h1{
+
+}*/
+
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.box{
+	width: 100vw;
+	height: 100vh;
+	color: #fff;
+	background-image: url('https://i.pinimg.com/736x/19/c1/ee/19c1ee1cf4832fd108b8160e6089da8d.jpg');
+	background-size: 100% 100% ;
+	background-position: center;
+	
+	background-attachment: fixed;
+	border: 2px  solid;
+	padding-top:100px;
+
+}
+h1{
+	 padding:;
+	 background: rgba(0, 0, 0, 0.5);
+	 text-align: center;
+	 margin-top: 100px;
+	 color: #fff;
+}

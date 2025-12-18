@@ -1,0 +1,79 @@
+#navt{
+			width: 100%;
+			text-align: center;
+		}
+		#navt_a a:link, #navt_a a:visited{
+			text-decoration: none;
+			color: black;
+			font-size: 20px;
+			padding: 20px;
+			font-weight: bold;
+		}
+		#logo{
+			width: 25%;
+			padding: 30px;
+		}
+		#navt_a #search:link,#navt_a #search:visited, #navt_a #search:hover{
+			color: grey;
+			background-color: white;
+		}
+
+		#navt_a a:hover{
+			background-color: grey;
+			color: white;
+		}
+
+		#navt_a button{
+			background-color: red;
+			border: none;
+			width:120px;
+			height: 50px;
+			font-size: 20px;
+			font-weight: bold;
+			color: white;
+		}
+		#mt{
+			width: 100%;
+			text-align: center;
+			padding: 30px;
+			border-spacing: 20px;
+		}
+		#mtd1{
+			background-image: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/bc282d7b-4271-4fc8-9ff3-e0fb89f57c2f/derie2y-9a2fe610-c635-4ae2-a2e0-c39e4ecc8ed2.jpg/v1/fill/w_1280,h_854,q_75,strp/bolu_tabiat_parki_by_snrozcn12_derie2y-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9ODU0IiwicGF0aCI6IlwvZlwvYmMyODJkN2ItNDI3MS00ZmM4LTlmZjMtZTBmYjg5ZjU3YzJmXC9kZXJpZTJ5LTlhMmZlNjEwLWM2MzUtNGFlMi1hMmUwLWMzOWU0ZWNjOGVkMi5qcGciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.JfeuqXbOe5Apv1lXcTYP-cN4fubvYorsJJDdxDo4N9I');
+			height: 500px;
+			background-repeat: no-repeat;
+			background-attachment: fixed;
+			background-size: cover;
+		}
+		#mtd1 h1{
+			color: white;
+			font-size: 80px;
+		}
+		#mtd1 button{
+			border: 3px solid white;
+			background-color: rgba(0, 0, 0, 0);
+			padding: 20px;
+			font-size: 20px;
+			color: white;
+			font-weight: bold;
+		}
+		#mtd1 button:hover{
+			background-color: white;
+			color: grey;
+		}
+		#tr2 td{
+			background-image: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/bc282d7b-4271-4fc8-9ff3-e0fb89f57c2f/derie2y-9a2fe610-c635-4ae2-a2e0-c39e4ecc8ed2.jpg/v1/fill/w_1280,h_854,q_75,strp/bolu_tabiat_parki_by_snrozcn12_derie2y-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9ODU0IiwicGF0aCI6IlwvZlwvYmMyODJkN2ItNDI3MS00ZmM4LTlmZjMtZTBmYjg5ZjU3YzJmXC9kZXJpZTJ5LTlhMmZlNjEwLWM2MzUtNGFlMi1hMmUwLWMzOWU0ZWNjOGVkMi5qcGciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.JfeuqXbOe5Apv1lXcTYP-cN4fubvYorsJJDdxDo4N9I');
+			height: 200px;
+			background-repeat: no-repeat;
+			background-attachment: fixed;
+			background-size: cover;
+			width: 25%;
+			font-weight: bold;
+			color: white;
+			font-size: 25px;
+			filter: blur(2px);
+		}
+
+		#tr2 td:hover {
+			filter: none;
+		}

@@ -1,0 +1,46 @@
+
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	overflow: hidden;	
+}
+
+
+.container {
+	max-width: 1280px;
+	min-height: 100vh;
+	
+	margin: auto;
+	padding-bottom: 900px;
+}
+
+.secont-title {
+	color: red;
+	font-size: 5rem;
+	text-align: center;
+}
+
+[class*=h1ا]{
+	border: 4px solid red
+
+}
+
+
+[class*=box]{
+	width: 600px;
+	height: 400px;
+	margin: 100px auto;
+	font-size: 5rem;
+	text-align: center;
+	padding-top: 60px;
+	border: 4px solid red;
+}
+
+.box-shadow-1:hover{
+	border-radius: 20px;	
+	border: 4px solid red;
+	border: none;
+	box-shadow: 0 0 30px red;
+}

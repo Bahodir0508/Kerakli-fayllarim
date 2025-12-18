@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>	
+</head>
+<body>
+
+<script>
+
+// if-1
+// Butun son berilgan. Agar, berilgan son musbat bo'lsa, 1ga oshirilsin, aks holda o'zgartirilmasin.Hosil bo'lgan sonni ekranga chiqaruvchi programma tuzilsin
+
+/*
+let a = -2;
+
+if(a>0) console.log(a+1);
+else console.log("bu son manfiy son:", a);
+*/
+
+// if-2
+// Butun son berilgan. Agar, berilgan son musbat bo'lsa, 1ga oshirilsin, aks holda 2 ga kamaytirilsin.Hosil bo'lgan sonni ekranga chiqaruvchi programma tuzilsin.
+/*
+let a = -3;
+
+if(a>0) console.log(a+1);
+else console.log(a+(-2));
+*/
+// if-3
+// Butun son berilgan. Agar, berilgan son musbat bo'lsa, 1ga oshirilsin, aks holda 2 ga kamaytirilsin.Agar 0 ga teng bo'lsa, 10ni o'zlashtirilsin. Hosil bo'lgan sonni ekranga chiqaruvchi programma tuzilsin.
+/*
+let a = 0;
+
+if(a>0) console.log(a+1);
+else if(a<0) console.log(a+(-2));
+else console.log(a=10);
+*/
+//if-4
+// uchta butun son berilgan. Shu sonlarnii ichida nechta musbat son borligini aniqlovchi programma tuzilsin.
+/*
+let a = 2;
+let b = 3;
+let c = 4;
+
+let k = 0;
+
+if(a>0) k++;
+if(b>0) k++;
+if(c>0) k++;
+
+console.log(k);
+*/
+//if-5
+// uchta butun son berilgan. Shu sonlarnii ichida nechta musbat va nechta manfiy son borligini aniqlovchi programma tuzilsin.
+/*
+let a = -2;
+let b = 4;
+let c = 6;
+
+let k = 0;
+
+
+if(a>0) k++;
+if(b>0) k++;
+if(c>0) k++;
+
+console.log("musbat sonlar:", k);
+console.log("manfiy sonlar:", 3-k); 
+*/
+
+//if-6
+// ikki xonali son berilgan. shu sonlarning kattasini aniqlovchi programma tuzilsin.
+/*
+let a = 7;
+let b = 4;
+
+if(a>b) console.log(a, "sonni eng katta son");
+else console.log(b, "soni eng katta son");
+*/
+
+//if-7
+// ikki xonali son berilgan. shu sonlarning kichigini  aniqlovchi programma tuzilsin.
+/*
+let a = 4;
+let b = 5;
+
+if(a>b) console.log(b, "sonni eng kichik son");
+else console.log(a, "sonni eng kichik son");
+*/
+
+//if-7
+// ikkita butun son berilgan. shu sonlarning kichigini tartib raqamini aniqlovchi programma tuzilsin.
+/*
+let a = 5;
+let b = 6;
+
+if(a>b) console.log(b, " eng kichik son Tartib raqami 2");
+else console.log(a, "sonni eng kichik son Tartib raqami 1");
+*/
+
+//if-8
+//ikkita son berilgan. shu sonalrning aval kattasini keyin kichigini ekranga chiqaruvhchi programa tuzilsin.
+/*
+let a = 7;
+let b = 7;
+
+if(a>b) console.log("eng katta son:", a + " " + "eng kichik son:", b );
+else if(a<b) console.log("eng katta son:", b + " " + "eng kichik son:", a );
+else console.log("bu sonlarning ikkalasi ham teng");
+*/
+
+//if-9
+// A va B sonlari berilgan. shu sonlarni shunday o'zgartirish kerakki , A va B katta bo'lsin. A va B ning qiymati ekranga chiqarilsin
+/*
+let a = 9;
+let b = 10;
+
+let c = " ";
+
+if(a>b) {
+	c = a;
+	a = b;
+	b = c;
+	console.log("eng katta son", a + " " + "eng kichik son:", b);
+}
+
+else {
+	c = a;
+	a = b;
+	b = c;
+	console.log("eng katta son", b + " " + "eng kichik son:", a);
+}
+*/
+//if-10
+// A va B butun sonlari berilgan. Agar o'zgaruvchilar o'zaro teng bo'lmasa, A va B o'zgaruvchilari ularning yig'indisini o'zlashtirilsin. Agar teng bo'lsa, 0 ni o'lashtirilsin. A va B ning qiymati ekranga chiqarilsin.
+/*
+let a = 5;
+let b = 5;
+
+if(a>b) console.log("bu sonlar o'zar teng emas:", a+b);
+else if(a<b)console.log("bu sonlar o'zar teng emas:", a+b);
+else console.log("bu sonlar o'zaro teng:", a=b=0);
+*/
+
+//if-11
+// A va B butun sonlari berilgan. Agar o'zgaruvchilar o'zaro teng bo'lmasa, eng kattasini o'zlashtirilsin. Agar teng bo'lsa, 0 ni o'lashtirilsin. A va B ning qiymati ekranga chiqarilsin.
+/*
+let a = 5;
+let b = 7;
+
+if(a>b) console.log("bu sonlar o'zar teng emas:", a);
+else if(a<b)console.log("bu sonlar o'zar teng emas:", b);
+else console.log("bu sonlar o'zaro teng:", a=b=0);
+*/
+
+//if-12
+// uchta son berilgan shu sonlarning eng kichigin aniqlovchi programma tuzilsin
+/*
+let a = 411;
+let b = 411;
+let c = 411;
+
+if(a>b && b>c
+	||
+	a>c && b>c ) console.log("eng kichik son:", c);
+else if(a>c && c>b 
+	||
+	c>b && a>b) console.log("eng kichik son:", b);
+else if(c>b && b>a ||
+	c>a && b>a) console.log("eng kichik son:", a);
+else console.log("bu sonlarning hammasi teng");
+*/
+
+//if-13
+// uchta son berilgan. shu sonlarni o'rtanchasi  (ya'ni katta va kichik sonlarini o'rtasidagi son) ni aniqlovchi programma tuzilsin.
+/*
+let a = 91;
+let b = 91;
+let c = 91;
+
+if(a>b && b>c || c>b && b>a) console.log("sonlarning eng o'rtanchasi:", b);
+else if(a>c && c>b || b>c && c>a ) console.log("sonlarning eng o'rtanchasi:", c);
+else if(b>a && a>c || c>a && a>b) console.log("sonlarning eng o'rtanchasi:", a);
+else console.log("bu sonlarning hammasi o'zaro teng:");
+*/
+
+//if-14
+// uchta son berilgan. shu sonlarni avval kichigini keyin kattasini ekranga chiqaruvchi programma tuzilsin.
+/*
+let a = 511;
+let b = 71;
+let c = 91;
+
+if(b>a && c>a || c>a && c>b) console.log(a, c); 
+else if(a>b && c>b || a>c && a>c) console.log(b, c);
+else if(a>c && b>c || a>b && a>c) console.log(c, a);
+else console.log("bu sonlar o'zaro teng:");
+
+*/
+//if-15
+// uchta son berilgan. shu sonlarning yig'indisi eng katta bo'ladigan ikkitasi ekranga chiqaruvchi programma tuzilsin
+/*
+let a = 61;
+let b = 61;
+let c = 61;
+
+if(a+b >= a+c) console.log(a, b);
+else if(a+c >= a+b) console.log(a, c);
+else if(b+c >= a+c) console.log(b, c);
+else ("dasturda xato!");
+*/
+
+// if-16
+// A, B, C haqiqiy sonlari berilgan. Agar berilgan sonlar o'sib bprish tartibida  bo'lsa sonlarni ikkilantiring, aks holda sonlarni ishorasi o'zgartirilsin. A, B, C ning qiymatlari ekranga chiqaruvchi programma tuzilsin.
+/*
+let a = 91;
+let b = 91;
+let c = 91;
+
+if(a<b && b<c) console.log(a*2, b*2, c*2);
+else if(a===b && b===c) console.log("bu sonlar o'zaro teng:", a, b, c);
+else console.log(a*(-1), b*(-1), c*(-1));
+*/
+
+//if-17
+// A, B, C haqiqiy sonlari berilgan. Agar berilgan sonlar o'sib borish yoki kamayib borish tartibida  bo'lsa sonlarni ikkilantiring, aks holda sonlarni ishorasi o'zgartirilsin. A, B, C ning qiymatlari ekranga chiqaruvchi programma tuzilsin.
+/*
+let a = 91;
+let b = 9101;
+let c = 91;
+
+if(a<b && b<c || a>b && b>c) console.log(a*2, b*2, c*2);
+else if(a===b && b===c) console.log("bu sonlar o'zaro teng:", a, b, c);
+else console.log(a*(-1), b*(-1), c*(-1));
+*/
+
+//if-18
+// uchta butun son berilgan. shu sonlarning ikkitasi o'zaro teng, qolgan bittasini tartib raqami aniqlansin.
+/*
+let a = 91;
+let b = 91;
+let c = 91;
+
+if(a===b) console.log("a va b sonlari o'zaro teng-" , c + " " + "c tartib raqami 3");
+else if(a===c)  console.log("a va c sonlari o'zaro teng-" , b + " " + "b tartib raqami 2");
+else if(b===c)  console.log("b va c sonlari o'zaro teng-" , a + " " + "a tartib raqami 1");
+else console.log("bu sonlarning hammasi o'zaro teng", a, b, c);
+*/
+
+//if-19
+// to'rtta butun son berilgan. shu sonlarning uchtasi o'zaro teng, qolgan bittasi tartib raqami aniqlansin.
+/*
+let a = 8;
+let b = 2;
+let c = 2;
+let d = 2;
+
+if(a===b && a===c) console.log("o'zaro teng", d  + '-tartib raqami 4');
+else if(a===b && a===d) console.log("o'zaro teng", c  + '-tartib raqami 3');
+else if(a===с && a===d) console.log("o'zaro teng", b  + '-tartib raqami 2');
+else if(b===с && b===d) console.log("o'zaro teng", a  + '-tartib raqami 1');
+
+else console.log("bu sonlarning hammasi o'zaro teng:", a, b, c, d);
+*/
+
+
+//if-20
+// sonlar o'qida uchta A, B, C nuqtalari berilgan. A nuqtaga eng yaqin nuqta va ular orasidagi masofa topilsin.
+/*
+let a = 5;
+let b = 81;
+let c = 81;
+
+if(a-b > a-c) console.log("A masofaga eng yaqini B nuqta:", b);
+else if(a-b < a-c) console.log("A masofaga eng yaqini C nuqta:", c);
+else console.log("A masofaga eng yaqini B va C nuqta:", b, c);
+*/
+
+//if-21
+//
+
+
+
+
+</script>
+</body>
+</html>

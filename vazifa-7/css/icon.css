@@ -1,0 +1,41 @@
+* {
+	padding: 0;
+	bottom: 0;
+	box-sizing: border-box;
+}
+
+
+body {
+	background-color: #222;
+}
+
+.full-container {
+	width: 98vw;
+	display: flex;
+	align-content: center;
+	justify-content: space-around;
+	scroll-y: none;
+}
+
+.card img {
+	display: flex;
+	justify-content: start;
+}	
+
+img {
+	width: 245px;
+	height: 245px;
+	cursor: pointer;
+	margin-top: 20px;
+}
+
+img:hover {
+	translate: 20px;
+	box-shadow: 5px 5px 20px 5px violet;
+	border-radius: 24px;
+}
+
+h1 {
+	color: #fff;
+	text-align: center;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+</head>
+<body>
+	<script>
+		let librery = {
+		books: [],
+
+		addBooks: function(book) {
+			this.books.push(book)
+		}, 
+
+		getbook: function(title) {
+			return this.books.find(book => book.title === title)
+		},
+
+		listBook: function() {
+			return this.books.map(book => book.title)
+		},
+
+		removeBook: function(title) {
+			this.books = this.books.filter(book => book.title !== title)
+		},
+	};
+
+	librery.addBooks({title: 'ikki eshik orasida', author: 'Abdulla Oripov', year: 2006})
+	librery.addBooks({title: 'urush', author: 'Pushkin', year: 1870})
+	librery.addBooks({title: 'mehrobdan chayon', author: 'Abdulla Avloniy', year: 2001})
+	librery.addBooks({title: 'Oq kema', author: 'Zulfiya', year: 1996})
+
+	librery.removeBook('Pushkin')
+	console.log(librery.listBook())
+	console.log(librery.getbook('urush'))
+	console.log(librery.year)
+	</script>
+
+</body>
+</html>	

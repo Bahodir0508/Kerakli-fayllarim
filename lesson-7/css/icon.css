@@ -1,0 +1,17 @@
+td {
+	border: 1px solid black;
+	border-collapse: collapse;
+	font-size: 70px;
+	padding: 30px;
+	text-align: center;
+}
+
+table {
+	border-spacing: 20px;
+}
+
+img {
+	width: 300px;
+	border: 2px solid red;
+	margin: 30px;
+}

@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif; /*bu hamma yozuvlarni qaysi usulda bo'lishi*/
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/*header bu birinchi kok ram=ngli sahifa*/
+header {
+    background: #007BFF; /*bu birinchi sahifani rangi*/
+    color: white; /*bu harflarni rangi yani oq*/
+    padding: 10px 0; 
+    text-align: center;/*bu elementni ortaga otkazish uchun ishlatiladi*/
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+/*bu ul di ichidagi li qismi*/
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+/*bu navdi ichidagi a */
+nav a {
+    color: white; /*a ni ichidagi ion-iconni rangi oq bolishini berilyapti*/
+    text-decoration: none; /*none*/
+}
+
+/*bu hamma sahifani ramkasi section*/
+section {
+    padding: 20px;
+    margin: 20px;
+    border: 1px solid #ddd; /*bu ramkalarni qanaqa rangda bolishini berilyabdi*/
+}
+
+/*bu uchinchi sahifa deluxe xona degan*/
+.room {
+    background: #f9f9f9;/*bunda deluxe xonani orqa foniga rang berilgan*/
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #ccc; /*bu ramkalarni qanaqa rangda bolishini berilyabdi*/
+
+
+/*bu aloqa sahifasi */
+#contact p:hover {
+    cursor: pointer;
+    color: red; /*hover bolganda harflar qiz rangli bolib qolsin deyilyabdi*/
+}
+
+/*bu eng ohirgi qismi bizning mehmon honamiz sizga yoqdi degan umiddaman degan qismi*/
+footer {
+    text-align: center;/*bu qismda elementni ortaga otkazilyabdi*/
+    padding: 10px 0;
+    background: #007BFF; /*orqa fonga rang berilyabdi*/
+    color: white; /*bunda harflarga oq rang berilyabdi*/
+    position: absolute;
+    width: 100%;
+    bottom: 20;
+}

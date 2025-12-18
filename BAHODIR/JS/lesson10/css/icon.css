@@ -1,0 +1,93 @@
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.container {
+	width: 100%;
+	height: 100vh;
+	background-color:#222;
+
+
+}
+
+[class*=loader-] {
+	width: 450px;
+	height: 150px;
+	position: relative;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	border-radius: 40px;
+	 	box-shadow: 0px 1px 2px rgba(0,255,255,0.5), 
+              0px 2px 4px rgba(0,255,255,0.5), 
+              0px 4px 8px rgba(0,255,255,0.5), 
+              0px 8px 16px rgba(0,255,255,0.5);
+}
+
+[class*=dot-] {
+	width: calc(100%/3 - 40px);
+	height: calc(100% - 40px);
+	background-color: #222;
+	float: left;
+	margin: 0 20px;
+	border-radius: 50%;
+	
+}
+
+.loader-1 [class*=dot-] {
+	transform: scale(.5);
+/*
+	animation-name:scale();
+	animation-duration: .45s;
+	animation-direction: alternate;
+	animation-iteration-count: 10;
+	animation-timing-function: linear;*/
+
+	animation: scale .45s linear alternate infinite;
+	background-color: red;
+	 	box-shadow: 0px 1px 2px rgba(0,255,255,0.5), 
+              0px 2px 4px rgba(0,255,255,0.5), 
+              0px 4px 8px rgba(0,255,255,0.5), 
+              0px 8px 16px rgba(0,255,255,0.5);
+}
+
+.loader-1 .dot-2 { 
+	animation-delay: .3s;
+	background-color: green;
+
+ }
+.loader-1 .dot-3 { 
+	animation-delay: .45s; 
+}
+
+@keyframes scale {
+	100% { transform: scale(1.0); }
+}
+
+.loader-2 [class*=dot-] {
+	transform: scale(.65);
+	animation: moveY .6s linear .1s infinite alternate;
+	background-color:yellow;
+	 	box-shadow: 0px 1px 2px rgba(0,255,255,0.5), 
+              0px 2px 4px rgba(0,255,255,0.5), 
+              0px 4px 8px rgba(0,255,255,0.5), 
+              0px 8px 16px rgba(0,255,255,0.5);
+
+}
+
+.loader-2 .dot-2 { 
+	animation-delay: .3s; 
+	background-color: red;
+}
+.loader-3 .dot-3 { 
+	animation-delay: .45s;
+	
+ }
+
+@keyframes moveY {
+	100% { transform: scale(.65) translateY(-120px);
+	 }
+}

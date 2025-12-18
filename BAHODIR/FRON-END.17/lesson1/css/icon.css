@@ -1,0 +1,94 @@
+ /*
+SELECTORS: ;
+	-universal(*)
+	-className(.text-box)
+*/
+
+* {
+	/*color: red;*/
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.box {
+	width: 400px;
+	height: 300px;
+	border: 20px solid black;
+	outline: 20px solid red;
+	padding: 20px;
+	margin: 30px;
+	box-sizing: border-box;
+}
+
+body,
+.container {
+	/*background-color: yellow;*/
+	height: 100vh;
+	margin-left: 20px;
+	color: white;
+	background-image: url(https://upload.wikimedia.org/wikipedia/commons/0/0a/Kyrgyzstan_Ala_Archa_National_Park_01.jpg);
+	background-repeat: no-repeat;
+
+/* x: left, center, right, ------ y: top, center, bottom */
+/* background-position: center center; */
+
+/* background-position: 10% - 40%; */
+	background-size: 100% 100%;
+	background-size: 100% auto;
+	background-size: cover;
+	background-position: 100% 0;
+	background-attachment: fixed;
+}
+
+body {
+	position: relative;
+	min-height: 100vh;
+	height: auto;
+}
+
+.text-box {
+	border: 4px solid green;
+	border-top-color: red;
+	border-bottom-style: dotted;
+	padding: 30px;
+	margin-top: ;
+	margin-right: ;
+	margin-bottom: ;
+	margin-left: ;
+
+	margin: 10px 40px;
+	/*margin: top_bottom left_right;*/
+
+	margin: 10px 30px 40px 50px;
+	margin: top right bottom left;
+}
+
+section {
+	height: 100vh;
+}
+
+.bg-gray {
+	background-color: gray;
+	/*opacity: 0......1;----gacha qiymatni qabul qiladi.*/
+	opacity: .5;
+}
+
+.bg-blue {
+	background-color: blue;
+	background-color: #0000FF66;
+	/*opacity: 0.2;*/
+	color: red;
+	position: sticky;
+	top: 0;
+}
+
+.bg-yellow {
+	background-color: yellow;
+	opacity: .5;
+}
+
+.bg-royalblue {
+	background-color: royalblue;
+	opacity: .5;
+}

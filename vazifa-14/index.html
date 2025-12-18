@@ -1,0 +1,42 @@
+!<!DOCTYPE html>
+<html>
+<head>
+	<style type="text/css">
+		#t1{
+			font-family: arial;
+		}
+		.redtext{
+			font-family: fantasy;
+			color: red;
+		}
+		.largetext{
+			font-size: 50px;
+		}
+		.smalltext{
+			font-size: 25px;
+		}
+		.d1{
+			width: 100%;
+			text-align: center;
+		}
+	</style>
+</head>
+<body>
+	<button class="largetext" onclick="document.getElementById('t1').style.color = 'yellow'">Yellow</button>
+	<button class="largetext" onclick="document.getElementById('t1').style.fontSize ='80px' ">80px</button>
+	<button class="largetext" onclick="document.getElementById('t1').style.backgroundColor ='green' ">Green bg</button>
+	<button class="largetext" onclick="document.getElementById('t1').innerHTML =Date() ">Change</button>
+	<h1 id="t1" class="largetext redtext">Title1</h1>
+	<p class="smalltext">Some text to test</p>
+	<h1 class="largetext">Title2</h1>
+	<h1 class="largetext redtext">Title3</h1>
+	<a href="first_page1.html" target="if1">Link</a>
+	<a href="https://hemis.tiu-edu.uz" target="if1">Link</a>
+	<div class="d1">
+		<iframe name="if1" src="https://hemis.tiu-edu.uz" width="700" height="500"></iframe>
+	</div>
+	<div class="d1">
+		<iframe  src="https://hemis.tiu-edu.uz" width="700" height="500" scrolling="no"></iframe>
+	</div>
+</body>
+</html>

@@ -1,0 +1,392 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Layout</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <style>
+        body {
+            background-color: #f4f4f4;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            background-image: url("https://pixlr.com/images/generator/image-editor.webp");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        header {
+            background: #333;
+            padding: 20px 0;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+        nav ul li {
+            display: inline;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        .card-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .card {
+            width: 230px;
+            height: 230px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        footer {
+            background: #222;
+            padding: 30px;
+            text-align: left;
+        }
+        .social-icons {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-left: 20px;
+        }
+        .social-icons i {
+            color: white;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Photo</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="card-container">
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+        </div>
+        <div class="card-container">
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+            <div class="card"></div>
+        </div>
+    </main>
+    <footer>
+        <div class="social-icons">
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-telegram-plane"></i>
+            <i class="fab fa-youtube"></i>
+        </div>
+    </footer>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tesla Website</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Orbitron', sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            -webkit-animation: color-change-5x 8s linear infinite alternate both;
+            animation: color-change-5x 8s linear infinite alternate both;
+        }
+@-webkit-keyframes color-change-5x {
+  0% {
+    background: #19dcea;
+  }
+  25% {
+    background: #b22cff;
+  }
+  50% {
+    background: #ea2222;
+  }
+  75% {
+    background: #f5be10;
+  }
+  100% {
+    background: #3bd80d;
+  }
+}
+@keyframes color-change-5x {
+  0% {
+    background: #19dcea;
+  }
+  25% {
+    background: #b22cff;
+  }
+  50% {
+    background: #ea2222;
+  }
+  75% {
+    background: #f5be10;
+  }
+  100% {
+    background: #3bd80d;
+  }
+}
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            background-color: rgba(0, 0, 0, 0.3);
+            color: white;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            cursor: pointer;
+            -webkit-animation: text-focus-in 1s cubic-bezier(0.550, 0.085, 0.680, 0.530) both;
+            animation: text-focus-in 1s cubic-bezier(0.550, 0.085, 0.680, 0.530) both;
+        }
+
+@-webkit-keyframes text-focus-in {
+  0% {
+    -webkit-filter: blur(12px);
+            filter: blur(12px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-filter: blur(0px);
+            filter: blur(0px);
+    opacity: 1;
+  }
+}
+@keyframes text-focus-in {
+  0% {
+    -webkit-filter: blur(12px);
+            filter: blur(12px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-filter: blur(0px);
+            filter: blur(0px);
+    opacity: 1;
+  }
+}
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 40px;
+        }
+        nav ul li a {
+            margin-right: 15px;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            position: relative;
+        }
+        nav ul li a::after {
+            content: "";
+            width: 0;
+            height: 3px;
+            background: red;
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+            transition: 0.3s;
+        }
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+        .hero {
+            background-image: url('https://source.unsplash.com/1600x600/?tesla,car');
+            height: 120px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        .cards-container {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            padding: 13px;
+            margin: 30px 0;border: 1px solid red;
+        }
+        .card {
+            width: 300px;
+            height: 320px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid black;
+            position: relative;
+        }
+
+        .card:hover {
+            -webkit-box-shadow: 19px 21px 13px 1px rgba(0,0,0,0.65);
+            -moz-box-shadow: 19px 21px 13px 1px rgba(0,0,0,0.65);
+            box-shadow: 19px 21px 13px 1px rgba(0,0,0,0.65);
+            transform: translateX(-10px);
+        }
+
+        .card h1 {
+            font-size: 2rem;
+            margin-top: 10px;
+            -webkit-animation: text-pop-up-top 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+            animation: text-pop-up-top 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+        }
+
+        .card p {
+            border: 1px solid red;
+            position: absolute;
+            margin-top: 120px;
+            filter: blur(9px);
+        }
+
+
+@-webkit-keyframes text-shadow-drop-tl {
+  0% {
+    text-shadow: 0 0 0 rgba(0, 0, 0, 0);
+  }
+  100% {
+    text-shadow: -6px -6px 18px rgba(0, 0, 0, 0.35);
+  }
+}
+@keyframes text-shadow-drop-tl {
+  0% {
+    text-shadow: 0 0 0 rgba(0, 0, 0, 0);
+  }
+  100% {
+    text-shadow: -6px -6px 18px rgba(0, 0, 0, 0.35);
+  }
+}
+
+
+        .card img{
+            width: 300px;
+            height: 320px;
+            cursor: pointer;
+            -webkit-animation: slide-in-fwd-center 0.4s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+            animation: slide-in-fwd-center 0.4s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+        }
+
+        .card img:hover{
+            width: 300px;
+            height: 320px;
+        }
+
+        footer {
+            background-color: rgba(100,100,100,0.2);
+            padding: 14px;
+            color: black;
+            width: 100%;
+            bottom: 0;
+            border: 1px solid red;
+        }
+
+        footer img {
+            width: 30px;
+            height: 30px;
+            display: flex;
+            justify-content: center;
+            margin: 5px;
+            border: 1px solid red;
+
+        }
+        .instagram,
+        .youtube,
+        .telegram {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+
+        .instagram h4 {
+            margin-left: 690px;
+        }
+
+        .telegram h4 {
+            margin-left: 695px;
+        }
+        .youtube h4 {
+            margin-left: 710px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">TESLA</div>
+        <nav>
+            <ul>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Car</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero"></section>
+    <section class="cards-container">
+        <div class="card" >
+            <h1>Tesla</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quis impedit autem, quam at nam tempora. Ea id delectus magnam cum adipisci, blanditiis ullam placeat? Cumque excepturi magnam illo quis qui.</p>
+            <img src="rasm/tesla.png" alt="Tesla Logo">
+        </div>
+        <div class="card">
+            <h1>Tesla</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quis impedit autem, quam at nam tempora. Ea id delectus magnam cum adipisci, blanditiis ullam placeat? Cumque excepturi magnam illo quis qui.</p>
+            <img src="rasm/tesla2.png" alt="Tesla Logo">
+        </div>
+        <div class="card">
+            <h1>Tesla</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quis impedit autem, quam at nam tempora. Ea id delectus magnam cum adipisci, blanditiis ullam placeat? Cumque excepturi magnam illo quis qui.</p>
+            <img src="rasm/tesla3.png" alt="Tesla Logo">
+        </div>
+    </section>
+    <footer>
+        <div class="instagram">
+            <img src="rasm/instagram.png" alt="">
+            <h3>Instagram</h3>
+            <h4>sheyx__ake.070</h4>
+        </div>
+       
+        <div class="telegram">
+             <img src="rasm/telegram.png" alt="">
+             <h3>Telegram</h3>
+             <h4>@La_rahata_fid_dunyo_050820</h4>
+        </div>
+        <div class="youtube">
+            <img src="rasm/youtube.png" alt="">
+            <h3>Youtube</h3>
+            <h4>Sheyx</h4>
+        </div>
+    </footer>
+</body>
+</html>

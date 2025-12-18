@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<style>
+		.button {
+			min-width: 1px;
+			max-width: 200px;
+			display: inline-block;
+			height: 20px;
+			padding: 10px;
+			background-color: #000;
+			color: #fff;
+			margin: 10px;
+			cursor: pointer;
+		}
+
+		.button:active {
+			background: #888;
+		}
+	</style>
+</head>
+<body> 	
+	<div class="button" onclick="PlayAudio()">Play</div>
+	<div class="button" onclick="PauseAudio()">Pause</div>
+	<div class="button" onclick="NextAudio()">Next</div>
+	<div class="button" onclick="PreviousAudio()">Previous</div>
+	<div class="button" id="time">00:00</div>
+	<div class="button" >
+		<input type="range" min="0.1" max="1" value="1" step="0.01" id="VolumeUpdate">
+	</div>
+
+
+	
+<script>
+	let DisplayTime = document.getElemntById('time')
+	let volumeUpdate = document.getElemeId('volumeUpdate')
+	let audioFiles = ['usic/m1.mp3', 'misuc/m2.mp3','music/m3.mp3','music/m4.mp4','music/m5.mp5',]
+
+	let currentTime = 0
+
+	let audio = new Audio(audioFiles[currentAudio])
+
+	function PlayAudio {
+		audio.play();
+	}
+
+	function Playaudio {
+		audio.pause();
+	}
+
+	function NextAudio {
+		if (currentAudio >= (audioFiles.length -1)) {
+			currentAudio = 0
+		}
+
+		currentAudio++
+		audio.src = audioFiles[currentAudio]
+		audio.play() ;
+
+		console.log(currentAudio)
+	}
+
+	function PreviousAudio() {
+		currentAudio--
+		if(currentAudio < 0) {
+			currentAudio = 0
+		}
+		audio.src = audioFiles[currentAudio]
+		audio.play()
+
+		console.log(currentAudio);	
+	}
+
+
+
+	function UpdateTime() {
+		let minutes = Math.floor(audio.currentTime / 60);
+		let seconds = Math.floor(audio.currentTime % 60);
+
+		if (second < 10) {
+			second = '0' + seconds
+		}
+
+		DisplayTime.textContent = minutes +':' seconds
+	}
+
+	audio.addEventListener('timeupdate', UpdateTime)
+
+	volume.Update.addEventListener('input', function()) {
+		audio.volume = volumeUpdate.value
+	}
+	console.log(volumeUpdate.value)
+	</script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+.contianer {
+	max-width: 1280px;
+	margin: auto;
+	padding: 20px;
+}
+
+h1.main-title {
+	font-size: 60px;
+}
+
+body {
+	background-color: slateblue;
+}
+
+.input-wrapper {
+	margin-top: 40px;
+	display: inline-block;
+	border-radius: 40px;
+	padding: 5px;
+	padding-right: 20px;
+	overflow: hidden;
+	background-color: white;
+}
+
+.input-wrapper:focus-within {
+	border: 2px solid red;
+}
+
+.input-wrapper * {
+	font-size: 40px;
+	vertical-align: middle;
+}
+
+.input-wrapper input {
+	padding: 10px;
+	padding-right: 0;
+	padding-left: 20px;
+	border: none;
+	outline: none;
+
+}
+
+
+.input-wrapper *:not(input) {
+	cursor: pointer;
+}
+
+[name="eye-off"] {
+	display: none;
+}

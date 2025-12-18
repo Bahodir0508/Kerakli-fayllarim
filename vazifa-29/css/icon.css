@@ -1,0 +1,271 @@
+* {
+	margin: 0;	
+	padding: 0;	
+	box-sizing: border-box;
+	font-family: san francisco;
+}
+
+body {
+  background-color: #000;
+  font-family: sans-serif;
+  text-align: center;
+  color: white;
+  height: 200vh;
+}
+
+nav {
+	width: 100vw;	
+	height: 8vh;
+	display: flex;
+	justify-content: center;
+}
+
+.mac {
+	width: 80vw;
+	height: 8vh;	
+	display: flex;
+	align-items: center;
+	justify-content: space-around;
+	font-weight: bold;
+  color: white;
+  transition: text-shadow 0.4s ease, transform 0.3s ease;
+}
+
+.mac > ion-icon:hover,
+.mac > p:hover {
+cursor: pointer;
+text-shadow:
+    0 0 10px #ffffff,
+    0 0 20px #ff9900,
+    0 0 40px #ff9900,
+    0 0 80px #ff9900;
+  transform: scale(1.03);
+}
+
+.container {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+}
+
+
+
+.glow-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 200px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow:
+    0 0 30px #fff,
+    0 0 60px #f90,
+    0 0 100px #fff;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.phone {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%;
+  max-width: 800px;
+  z-index: 2;
+}
+
+.title {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  font-size: 24px;
+}
+
+.buy-btn {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #0071e3;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  z-index: 3;
+}
+
+.buy-btn:hover {
+  background-color: #005bb5;
+}
+
+.container-top {
+	width: 100vw;
+  height: 120vh;
+  background-color: #1D1D1F;
+  position: relative;
+}
+
+.container-top img{
+	width: 90vw;
+  height: 90vh;
+  margin-top: 40px;
+  border-radius: 30px;
+}
+
+.container-top > h1 {
+  margin: 70px 780px 20px 0px;
+  font-size: 4rem;
+  text-shadow:
+    0 0 30px #fff,
+    0 0 60px #f90,
+    0 0 100px #fff;
+}
+
+.container-top > p {
+  position: absolute;
+  top: 25vh;
+  left: 20vh;
+  font-size: 2rem;
+  text-align: left;
+  font-weight: bold;
+}
+
+.container-left {
+  width: 100vw;
+  height: 120vh;
+  position: relative;
+}
+
+.container-left img{
+  width: 90vw;
+  height: 90vh;
+}
+
+.container-left > h1 {
+  position: absolute;
+  top: 8vh;
+  left: 8vh;
+  font-size: 3rem;
+  text-align: left;
+  font-weight: bold;
+}
+
+.container-right {
+  width: 100vw;
+  height: 120vh;
+  position: relative;
+}
+
+.container-right img{
+  width: 100vw;
+  height: 90vh;
+}
+
+.container-right > h1 {
+  position: absolute;
+  top: -7vh;
+  left: 82vh;
+  font-size: 3rem;
+  font-weight: bold;
+  text-shadow:
+    0 0 30px #fff,
+    0 0 60px #f90,
+    0 0 100px #fff;
+}
+
+.container-bottom {
+  width: 100vw;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+
+}
+.container-bottom > .card1,
+.container-bottom > .card2 {
+  width: 50vw;
+  height: 50vh;
+}
+
+.container-bottom > .card1 > p,
+.container-bottom > .card2 > p {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.container2 {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.container2 .card3 > img,
+.container2 .card4 > img{
+  width: 40vw;
+  height: 80vh;
+  border-radius: 20px;
+}
+
+.container2 .card3 > p,
+.container2 .card4 > p {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+
+footer {
+  width: 100vw;
+  height: 110vh;
+  margin-top: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+
+footer > .card5 > img{
+  width: 30vw;
+  height: 80vh;
+  border-radius: 20px;
+}
+
+footer > .card6 > img{
+  width: 40vw;
+  height: 80vh;
+  border-radius: 20px;
+}
+
+footer > .card5 > p,
+footer > .card6 > p {
+  color: orange;
+  margin: 10px;
+}
+
+
+footer > .card5 > button,
+footer > .card6 > button {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  padding: 10px;
+  border-radius: 16px;
+  font-weight: bold;
+   background-color: #0071e3;
+  color: white;
+  border: none;
+}
+
+footer > .card5 > button:hover,
+footer > .card6 > button:hover {
+  background-color: #005bb5;
+  cursor: pointer;
+}
+
+

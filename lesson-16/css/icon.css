@@ -1,0 +1,61 @@
+body {
+	height: 1000px;
+	width: 100%;
+	background-image: url("https://www.bmw-m.com/content/dam/bmw/marketBMW_M/www_bmw-m_com/all-models/m-automobile/m5-limousine/2024/tech-highlights/bmw-m5-sedan-hd-15.jpg");
+	background-repeat: no-repeat;
+	background-position: center center;
+	background-attachment: fixed;
+	/*background-attachment: scroll;*/
+	background-color: lightblue;
+	/*background-size: cover;*/
+	/*background-size: 400px 400px;*/
+	/*background-size: 100% 50%;*/
+	/*background-size: 100%;*/
+	/*background-size: 20%;*/
+	background-size: contain;
+	/*background-size: cover, contain;*/
+}
+
+.d_s {
+	width: 290px;
+	height: 290px;
+	font-size: 30px;
+	font-weight: bold;
+	border: 20px solid black;
+	display: inline-block;
+	text-align: center;
+	padding: 35px;
+}
+
+.d_s:nth-child(1) {background: red}
+.d_s:nth-child(2) {background: blue}
+.d_s:nth-child(3) {background: green;}
+.d_s:nth-child(4) {background: yellow;}
+
+/*#d1 {opacity: 0.3}*/
+#d1 {
+	/*border: 5px dotted black;
+	border-style: dotted;*/
+	border-style: dotted;
+	border-width: 10px;
+}
+/*#d2 {opacity: 0.7}*/
+
+#d2 {
+	border-style: ridge;
+	border-width: 20px;
+}
+/*#d3 {background-color: rgba(100, 150, 200, 0.5);}*/
+#d3 {
+	border-style: groove;
+	border-width: 25px;
+}
+/*#d4 {background-color: rgba(120, 180, 240, 0.7);}*/
+#d4 {
+	border-style: outset;
+	border-width: 30px;
+	border-color: ;
+	/*border-color: red green yellow blue;*/
+	/*border-color: solid;*/
+
+}

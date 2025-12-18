@@ -1,0 +1,175 @@
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	background: #c1f1f2;
+}
+
+.container {
+	max-width: 1280px;
+	min-height: 100vh;
+	background-color:#fff;
+	margin: auto;
+	padding-bottom: 900px;
+}
+
+.main-title {
+	font-size: 5rem;
+	text-align: center;
+}
+
+.second-title {
+	font-size: 3.5rem;
+	text-align: center;
+}
+
+[class*=text-shadow] {
+	text-align: center;
+	margin: 40px 0;
+	font-size: 3rem;
+}
+
+.text-shadow-1 {
+	text-shadow: 0px 5px red;
+}
+
+.text-shadow-2 {
+	text-shadow: 0px 5px red ;
+}
+
+.tex-shadow-3 {
+	text-shadow: -5px -5px red;
+}
+
+.text-shadow-4 {
+	color: $005D2BF4;
+	text-shadow: 3px -3px 10px red;
+}
+
+.text-shadow-5 {
+	color: yellow;
+	text-shadow: 0 0 5px royalblue;
+}
+
+.text-shadow-6{
+	color: #fff;
+	text-shadow: 0 0 10px  royalblue;
+}
+
+.text-shadow-7 {
+	text-shadow: 
+		3px 0 red,
+		0 3px green,
+		-3px 0 blue,
+		-3px -3px yellow;
+}
+
+.text-shadow-8 {
+	text-shadow: 
+		2px 2px .6 #444,
+		3px 3px .6 #888,
+		4px 3px .6 #bbb,
+		5px 5px .6 #ddd;
+
+}
+
+[class*=box]{
+	width: 600px;
+	height: 400px;
+	margin: 100px auto;
+	font-size: 5rem;
+	text-align: center;
+	padding-top: 60px;
+	border: 1px solid red;
+
+}
+
+.box-shadow-1 {
+	box-shadow: 20px 20px red;
+}
+
+.box-shadow-2 {
+	box-shadow: 10px 10px 30px royalblue;
+}
+
+.box-shadow-3 {
+	border-radius: 20px;
+	border: none;
+	box-shadow: -10 -10 30px yellow;
+}
+
+.box-shadow-4 {
+	border-radius: 20px;
+	border: 2px solid red;
+	border: none;
+	box-shadow: 0 0 30px yellow;
+}
+
+.box-shadow-5 {
+	border-radius: 20px;
+	
+	border: none;
+	box-shadow: 40px 40px 40px 20px red;
+
+}
+
+.box-shadow-6 {
+	border-radius: 20px;
+	border: 2px solid red;
+	border: none;
+	box-shadow: 10px 10px #777,
+		 		20px 20px #888,
+		 		30px 30px #aaa,
+		 		40px 40px #ddd,
+		 		50px 50px #eee;
+}
+
+.box-shadow-7 {
+	border-radius: 20px;	
+	border: none;
+	box-shadow: 0 0 40px #777 inset;
+}
+
+.box-shadow-8 {
+	border-radius: 20px;
+	border: none;
+	background-color: #fff;
+	box-shadow: 40 40 0 20px yellow;
+}
+
+.parent {
+	padding-top: 200px;
+	height: 100vh;
+	background-color: #c1c1c1;
+}
+
+.text-effect {
+	margin: auto;
+	margin-top: 100px;
+	font-size: 3rem;
+	padding: 10px;
+	width: 800px;
+}
+
+.text-effect:hover{
+	box-shadow: 0 0 20px grey ;
+	height: 400px;
+
+	overflow: hidden;
+	word-break: break-all;
+	writing-mode: vertical-rl;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+

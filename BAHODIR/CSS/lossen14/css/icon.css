@@ -1,0 +1,152 @@
+
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+
+.container{
+	max-width: 1280px;
+	min-height: 100wh;
+	margin: auto;
+	padding-bottom: 600px;
+}
+
+.main-title{
+	font-size: 50px;
+	text-align: center;
+}
+
+.box{
+	font-size: 30px;
+	width: 600px;
+	height: 300px;
+	background-color: grey;
+	position: relative;	
+}
+
+.box::before{
+	content:'before';
+	background-color: red;
+	position: absolute;
+	bottom: 0;
+}
+
+.box::after{
+	content: 'after';
+	background-color: royalblue;
+	position: absolute;
+	right: 0;
+	height: 0;
+	color:#fff;
+}
+
+.item{
+	position: relative;
+	top: 30%;
+	left: calc(100% - 300px);
+	width: 300px;
+	background-color: black;
+	color: #fff;
+	padding: 12px;
+
+	border-top-left-radius: 30px;
+	border-bottom-left-radius: 30px;
+}
+
+.top,
+.bottom{
+	position: absolute;
+	background-color: black;
+	width: 40px;
+	height: 40px;
+	right: 0;
+	bottom: 100%;
+}
+
+.bottom{
+	top: 100%;
+}
+
+.item::before,
+.item::after{
+	content:'';
+	position: absolute;
+	width: 70px;
+	height: 70px;
+	background-color: grey;
+	right: 0;
+	bottom: 100%;
+	z-index: 10;
+	border-bottom-right-radius: 50%;
+
+}
+
+.item::after{
+	top: 100%;
+	border-bottom-right-radius: unset;
+	border-top-right-radius: 50%;
+}
+
+.text{
+	font-size: 50px;
+	text-align: center;
+	width: 1000px;
+	margin: 50px auto;
+	border: 2px solid red;
+	padding: 20px;
+}
+
+.text::first-letter{
+	color:red;
+
+}
+
+.text::first-line{
+	background-color: grey;
+
+}
+
+.text::selection{
+	background-color: #1a2b3c;
+	color: royalblue;
+}
+
+*::-webkit-scolbar{
+	width: 20px;
+
+}
+
+*::-webkit-scolbar-track{
+	background-color: grey;
+	background-color:#1a2b3c;
+
+}
+
+*::-webkit-scolbar-thumb{
+	background-color:#1a2b3c ;
+	background-color: #ff0000;
+	border-radius: 20px;
+	background-size: 100% 100%;
+}
+
+*::-webkit-scolbar-thumb: hover{
+	background-color: #ff0000;
+
+
+}
+
+.card-wrapper{
+	width: 800px;
+	height: 800px;
+	border-bottom-right-radius: 4px solid red;
+	overflow: scroll;
+}
+
+.card{
+	height: 200px;
+	margin: 20px;
+	background-color: royalblue;
+	border-radius: 20px;
+}

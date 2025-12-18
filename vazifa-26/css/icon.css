@@ -1,0 +1,135 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: cursive;
+}
+
+.full-conatiner {
+	width: 100vw;
+	height: 1500px;
+}
+
+.logo {
+	width: 100vw;
+	height: 8vh;
+	background: #4B7AF0;
+}
+
+.logo,
+.icon{
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+}
+.logo h1 {
+	width: 70vw;
+	height: 8vh;
+	margin-left: 60px;
+}
+
+.logo >.icon {
+	width: 30vw;
+	height: 8vh;
+}
+.bottom {
+	width: 100vw;
+	height: 70vh;
+	display: flex;
+	justify-content: center;
+	position: relative;
+}
+
+.bottom img {
+	width: 70vw;
+	height: 70vh;
+}
+
+button {
+	width: 5vw;
+	height: 5vh;
+}
+
+.p {
+	width: 20vw;
+	height: 40vh;
+}
+
+button,
+.p {
+	position: absolute;
+}
+
+button{
+	top: 60vh;
+	left: 37vh;
+}
+.p{
+	top: 3vh;
+	left: 150vh;
+}
+nav{
+	width: 97vw;
+	height: 8vh;
+	margin-left: 15px;
+	border-radius: 15px;
+	display: flex;
+	align-items: center;
+	justify-content: space-evenly;
+	background: #4B7AF0;
+	font-size: 1.5rem;
+	position: sticky;
+  	top: 0;
+}
+
+.grad {
+	width: 100vw;
+	height: 140vh;
+	background: #6D8AF0;
+}
+
+.grad >.card-1,
+.grad > .card-2 {
+	width: 100vw;
+	height: 35vh;
+	display: flex;
+	align-items: center;
+	justify-content: space-evenly;
+}
+
+.grad > .card-1 > .ard > img,
+.grad > .card-2 > .ard > img {
+	width: 10vw;
+	height: 20vh;
+	border-radius: 50%;
+}
+
+.grad > .card-1 > .ard > p,
+.grad > .card-2 > .ard > p {
+	margin-left: 50px;
+}
+
+footer {
+	width: 100vw;
+	height: 15vh;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	background: #4B7AF0;
+}
+
+footer .left{
+	width: 70vw;
+	height: 15vh;
+	margin: 20px 0px 0px 40px;
+}
+
+footer .right{
+	width: 30vw;
+	height: 15vh;
+	font-size: 1.5rem;
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+}
+

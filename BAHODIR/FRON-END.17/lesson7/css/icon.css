@@ -1,0 +1,96 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.slider-box {
+	height: 100vh;
+	background-color: #18172C;
+}
+
+.main-title {
+	text-align: center;
+	font-size: 4rem;
+	padding: 50px 0;
+	color: aliceblue;
+}
+
+.slider {
+	width: 200px;
+	height: 100px;
+	display: block;
+	border-radius: 50px;
+	margin: 30px auto;
+	position: relative;
+	border: 1px solid red;	
+}
+
+.slider::before,
+.slider::after {
+	width: calc(50% - 2px);
+	height: 100%;
+	content: '';
+	display: inline-block;
+	float: left;
+	z-index: 2000;
+	border: 1px solid yellow;
+}
+
+.slider::before {
+	background-image: 
+	url();-----------------------------------Bu yerga rasm qo'yish kerak!
+	background-size: 100%;
+	background-repeat: no-repeat;
+}
+
+.slider::after {
+	background-image: 
+	url();-----------------------------------Bu yerga rasm qo'yish kerak!
+	background-size: 60%;
+	background-position: 50% 50%;
+	background-repeat: no-repeat;
+}
+
+.slider input {
+	width: 0;
+	height: 0;
+}
+
+.slider input::after,
+.slider input::before {
+	content: '';
+	position: absolute;
+}
+
+.slider::after {
+	height: calc(100% -  8px);
+	aspect-ratio: 1/1;
+	background-color: #ffffff;
+	border-radius: 50%;
+	top: 4px;
+	left: 4px;
+	transition: tranform .4s;
+	z-index: 3;
+}
+
+.slider input::before {
+	width: 100%;
+	height: 100%;
+	background-color: #424156;
+	top: 0;
+	left: 0;
+	border-radius: 50%;
+	transition: background-color .4s;
+	z-index: -1;
+}
+
+/*Circle slider*/
+.slider input:checked::after {
+	transform: translateX(100px);
+}
+
+/*backgraund color slider*/
+.slider input:checked::before {
+	background-color: #00BC77;
+}

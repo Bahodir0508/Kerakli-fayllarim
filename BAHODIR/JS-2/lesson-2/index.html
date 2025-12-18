@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    *{
+   margin: 0;	
+   padding: 0;
+   box-sizing: border-box;
+   color: #fff;
+  }
+
+  body {
+   width: 100vw;
+   height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+  }
+
+  .container {
+   width: 400px;
+   height: 600px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   padding: 5px;
+   border-radius: 10px;
+   background: blue;
+  }
+  .img {
+   height: 40%;
+   width: 100%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   border: 1px solid red;
+  }
+
+  img {
+   height: 80%;
+   aspect-ratio: 1/1;
+   background: #000;
+   transition: all .5s;
+   border-radius: 50%;
+  }
+
+  .image-rotate {
+   animation: album 5s linear infinite;
+  }
+
+  @keyframes album {
+   from {
+    transform: rotate(0deg);
+   } to {
+    transform: rotate(360deg);
+   }
+  }
+
+  .text, .progress, .buttons {
+   width: 90%;
+   height: 20%;
+   display: flex;
+   justify-content: space-between;
+  }
+
+  .progress {
+   align-items: center;
+  }
+
+  .progress-time {
+   width: 30%;
+   height: 20px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+  }
+
+  input[type=range] {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 15px;
+    width: 60%;
+    background: #ddd;
+    opacity: 0.7; 
+    -webkit-transition: .2s;
+    transition: opacity .2s;
+    border-radius: 5px;
+      }
+  
+  input[type=range]:hover {
+    opacity: 1;
+  }
+  
+  input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px; 
+    height: 20px; 
+    border-radius: 50%;
+    background: #ff0000; 
+    cursor: pointer;
+  }
+
+  .text {
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+  }
+
+  .button {
+   width: 50px;
+   height: 50px;
+   background: red;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   color: #fff;
+   font-size: 30px;
+  }
+
+  .button:active {
+   opacity: .7;
+  }
+
+  .pause {
+   display: none;
+  }
+
+  .buttons {
+   align-items: center;
+   justify-content: space-between;
+  }
+
+  .pp-button {
+   width: 50px;
+   aspect-ratio: 1/1;
+   position: relative;
+  }
+
+  .pp-button > *{
+   position: absolute;
+  }
+
+  @media screen and (max-width: 490px) {
+   .container {
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+   }
+  }
+ </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="img">
+            <img id="musicImg" src="" alt="">
+        </div>
+        <div class="text">
+            <h1 id="musicTitle">title name</h1>
+            <h3 id="musicArtist">artist name</h3>
+        </div>
+        <div class="progress">
+            <div class="progress-time">
+             <div class="pr-button" id="time">00:00</div>
+             
+             <div class="pr-button" id="timeStatic">00:00</div>
+            </div>
+            <input type="range" id="progressBar" value="0">
+            
+        </div>
+        <div class="buttons">
+            <div class="button" onclick="PreviousAudio()">
+                <ion-icon name="arrow-back-outline"></ion-icon>
+            </div>
+            <div class="pp-button">
+                <div class="button pause" onclick="PauseAudio()">
+                    <ion-icon name="pause-outline"></ion-icon>
+                </div>
+                <div class="button play" onclick="PlayAudio()">
+                    <ion-icon name="caret-forward-outline"></ion-icon>
+                </div>
+            </div>
+            <div class="button" onclick="NextAudio()">
+                <ion-icon name="arrow-forward-outline"></ion-icon>
+            </div>
+        </div>
+    </div>
+
+<!--     <audio controls>
+        <source src="music/m2.mp3" type="">
+    </audio> -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+	<script>
+	let displayTime = document.getElementById('time')
+	  let displayTimeStatic = document.getElementById('timeStatic')
+	  let volumeUpdate = document.getElementById('VolumeUpdate')
+	  let progressBar = document.getElementById('progressBar')
+	  let playButton = document.querySelector('.play')
+	  let musicTitle = document.querySelector('#musicTitle')
+	  let musicArtist = document.querySelector('#musicArtist')
+	  let musicImg = document.querySelector('#musicImg')
+	  let pauseButton = document.querySelector('.pause')
+
+	  let audioFiles = [
+	      {
+	          img: 'image/img1.jpg',
+	          name: 'music 1',
+	          egasi: 'artist 1',
+	          link: 'music/m1.mp3'
+	      },
+	      {
+	          img: 'image/img2.png',
+	          name: 'music 2',
+	          egasi: 'artist 2',
+	          link: 'music/m2.mp3'
+	      },
+	      {
+	          img: 'image/img3.jpg',
+	          name: 'music 3',
+	          egasi: 'artist 3',
+	          link: 'music/m3.mp3'
+	      },
+	      {
+	          img: 'image/img4.jpg',
+	          name: 'music 4',
+	          egasi: 'artist 4',
+	          link: 'music/m4.mp3'
+	      },
+	      {
+	          img: 'image/img5.jpg',
+	          name: 'music 5',
+	          egasi: 'artist 5',
+	          link: 'music/m5.mp3'
+	      }
+	  ];
+
+	  document.addEventListener("DOMContentLoaded", function(){
+	     musicTitle.textContent = audioFiles[currentAudio].name
+	     musicArtist.textContent = audioFiles[currentAudio].egasi
+	     musicImg.src = audioFiles[currentAudio].img
+	  });
+
+	  console.log(audioFiles)
+	  let currentAudio = 0;
+
+	  let audio = new Audio(audioFiles[currentAudio].link)
+
+	  audio.addEventListener('loadedmetadata', function(){
+	   progressBar.max = audio.duration
+	   console.log(audio.duration)
+	  })
+
+	  function PlayAudio() {
+	   audio.play()
+	   pauseButton.style.display = 'flex'
+	   playButton.style.display = 'none'
+	   musicImg.classList.add('image-rotate')
+	   console.log(audio.duration)
+	  }
+
+	  function PauseAudio() {
+	   audio.pause()
+	   pauseButton.style.display = 'none'
+	   playButton.style.display = 'flex'
+	   musicImg.classList.remove('image-rotate')
+	  }
+
+	  function NextAudio() {
+	   if (currentAudio >= (audioFiles.length - 1)) {
+	    currentAudio = 0
+	   }
+	   currentAudio++
+	   audio.src = audioFiles[currentAudio].link
+	   musicTitle.textContent = audioFiles[currentAudio].name
+	     musicArtist.textContent = audioFiles[currentAudio].egasi
+	     musicImg.src = audioFiles[currentAudio].img
+	   audio.play()
+
+	   console.log(currentAudio)
+	  }
+
+
+	  function PreviousAudio() {
+	   currentAudio--
+	   if (currentAudio < 0) {
+	    currentAudio = 0
+	   }
+	   audio.src = audioFiles[currentAudio].link
+	   musicTitle.textContent = audioFiles[currentAudio].name
+	     musicArtist.textContent = audioFiles[currentAudio].egasi
+	     musicImg.src = audioFiles[currentAudio].img
+	   audio.play()
+
+	   console.log(currentAudio)
+	  }
+
+	  function UpdateTime() {
+	   var minutes = Math.floor(audio.currentTime / 60)
+	   var seconds = Math.floor(audio.currentTime % 60)
+
+	   if (seconds < 10) {
+	    seconds = '0' + seconds
+	   }
+	   if (minutes < 10) {
+	    minutes = '0' + minutes
+	   }
+
+
+	   displayTime.textContent = minutes + ':' + seconds
+	  }
+
+	  function DisplayStaticTime(){
+	   var minutes = Math.floor(audio.duration / 60)
+	   var seconds = Math.floor(audio.duration % 60)
+
+	   if (seconds < 10) {
+	    seconds = '0' + seconds
+	   }
+	   if (minutes < 10) {
+	    minutes = '0' + minutes
+	   }
+
+
+	   displayTimeStatic.textContent = minutes + ':' + seconds
+	  }
+
+
+	  audio.addEventListener('timeupdate', UpdateTime)
+	  audio.addEventListener('timeupdate', DisplayStaticTime)
+
+	  audio.addEventListener('timeupdate', function(){
+	   progressBar.value = audio.currentTime
+	  })
+
+    </script>
+</body>
+
+</html>
